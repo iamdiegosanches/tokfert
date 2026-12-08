@@ -1,0 +1,123 @@
+30 execuções pendentes (0 já no arquivo)
+[1/30] atencao/e0 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (190s)
+    n=64: acc_exata=1.000 (190s)
+    n=128: acc_exata=0.609 (190s)
+[2/30] atencao/e0 k=1 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (183s)
+    n=64: acc_exata=1.000 (183s)
+    n=128: acc_exata=0.588 (183s)
+[3/30] atencao/e0 k=1 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (186s)
+    n=64: acc_exata=1.000 (186s)
+    n=128: acc_exata=0.537 (186s)
+[4/30] mamba2/e0 k=1 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.737 (215s)
+    n=64: acc_exata=0.409 (215s)
+    n=128: acc_exata=0.094 (215s)
+[5/30] mamba2/e0 k=1 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.586 (197s)
+    n=64: acc_exata=0.238 (197s)
+    n=128: acc_exata=0.043 (197s)
+[6/30] mamba2/e0 k=1 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.761 (199s)
+    n=64: acc_exata=0.364 (199s)
+    n=128: acc_exata=0.107 (199s)
+[7/30] mamba2/e1 k=1 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.916 (210s)
+    n=64: acc_exata=0.749 (210s)
+    n=128: acc_exata=0.314 (210s)
+[8/30] mamba2/e1 k=1 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.955 (199s)
+    n=64: acc_exata=0.659 (199s)
+    n=128: acc_exata=0.285 (199s)
+[9/30] mamba2/e1 k=1 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.907 (197s)
+    n=64: acc_exata=0.722 (197s)
+    n=128: acc_exata=0.313 (197s)
+[10/30] mamba2/e2 k=1 ctrl=False conteudo s=0 lr=0.003
+21 execuções pendentes (9 já no arquivo)
+[1/21] mamba2/e2 k=1 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.974 (217s)
+    n=64: acc_exata=0.895 (217s)
+    n=128: acc_exata=0.527 (217s)
+[2/21] mamba2/e2 k=1 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.995 (194s)
+    n=64: acc_exata=0.950 (194s)
+    n=128: acc_exata=0.390 (194s)
+[3/21] mamba2/e2 k=1 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.964 (197s)
+    n=64: acc_exata=0.887 (197s)
+    n=128: acc_exata=0.500 (197s)
+[4/21] gdn/e0 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (265s)
+    n=64: acc_exata=0.966 (265s)
+    n=128: acc_exata=0.499 (266s)
+[5/21] gdn/e0 k=1 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.989 (262s)
+    n=64: acc_exata=0.748 (262s)
+    n=128: acc_exata=0.036 (263s)
+[6/21] gdn/e0 k=1 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (263s)
+    n=64: acc_exata=0.968 (263s)
+    n=128: acc_exata=0.399 (263s)
+[7/21] gdn/e1 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.999 (262s)
+    n=64: acc_exata=0.910 (262s)
+    n=128: acc_exata=0.414 (262s)
+[8/21] gdn/e1 k=1 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.001 (264s)
+    n=64: acc_exata=0.000 (264s)
+    n=128: acc_exata=0.000 (264s)
+[9/21] gdn/e1 k=1 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (263s)
+    n=64: acc_exata=0.991 (264s)
+    n=128: acc_exata=0.333 (264s)
+[10/21] gdn/e2 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.999 (262s)
+    n=64: acc_exata=0.977 (262s)
+    n=128: acc_exata=0.294 (262s)
+[11/21] gdn/e2 k=1 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.692 (263s)
+    n=64: acc_exata=0.226 (263s)
+    n=128: acc_exata=0.086 (263s)
+[12/21] gdn/e2 k=1 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (261s)
+    n=64: acc_exata=0.999 (261s)
+    n=128: acc_exata=0.634 (261s)
+[13/21] hibrido/e0 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.990 (295s)
+    n=64: acc_exata=0.981 (295s)
+    n=128: acc_exata=0.692 (295s)
+[14/21] hibrido/e0 k=1 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.988 (295s)
+    n=64: acc_exata=0.978 (296s)
+    n=128: acc_exata=0.638 (296s)
+[15/21] hibrido/e0 k=1 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.989 (296s)
+    n=64: acc_exata=0.983 (296s)
+    n=128: acc_exata=0.690 (296s)
+[16/21] hibrido/e1 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.796 (291s)
+    n=64: acc_exata=0.659 (291s)
+    n=128: acc_exata=0.304 (291s)
+[17/21] hibrido/e1 k=1 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.824 (295s)
+    n=64: acc_exata=0.678 (296s)
+    n=128: acc_exata=0.306 (296s)
+[18/21] hibrido/e1 k=1 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.799 (294s)
+    n=64: acc_exata=0.659 (294s)
+    n=128: acc_exata=0.308 (294s)
+[19/21] hibrido/e2 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.990 (284s)
+    n=64: acc_exata=0.982 (284s)
+    n=128: acc_exata=0.722 (284s)
+[20/21] hibrido/e2 k=1 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.987 (295s)
+    n=64: acc_exata=0.981 (295s)
+    n=128: acc_exata=0.651 (295s)
+[21/21] hibrido/e2 k=1 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.989 (295s)
+    n=64: acc_exata=0.984 (295s)
+    n=128: acc_exata=0.723 (295s)

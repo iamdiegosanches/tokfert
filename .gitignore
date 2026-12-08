@@ -1,0 +1,13 @@
+.env/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dados/
+tokenizadores/
+execucoes/
+resultados/
+*.pt
+*.bin
+*.idx.npz
+*.log

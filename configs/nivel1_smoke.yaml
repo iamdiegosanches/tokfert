@@ -1,0 +1,47 @@
+# Smoke test do Nível 1 (~5 min). Esperado: atenção perto de 100%; Mamba-2 com estado 4 abaixo do de estado 32.
+# Decisões da calibração de 25/11/2026 (resultados/calibracao.jsonl e resultados/profundidade.jsonl):
+# - 3 camadas para atenção, Mamba-2 e Gated DeltaNet: é a única profundidade em que as três aprendem.
+#   Com 2 camadas a GDN não aprende; com 4 a atenção trava num platô em qualquer LR.
+# - QK-norm na atenção: sem ela, a atenção com 3 camadas também trava (3% contra 99%).
+# - Híbrido 3:1 com 4 camadas (3 GDN + 1 atenção), só como controle positivo.
+# - Mistura de 4 a 64 pares por passo e 20.000 passos: com 2.000 passos e 64 pares fixos, nada aprendia.
+base:
+  W: 4096
+  d_model: 128
+  n_camadas: 3
+  batch: 128
+  passos: 8000
+  n_pares_treino:
+  - 4
+  - 8
+  - 16
+  - 32
+  - 64
+  n_pares_eval:
+  - 64
+  lotes_eval: 4
+  batch_eval: 64
+  n_distratores: 64
+  log_cada: 1000
+  backend: fla
+arquiteturas:
+- arq: atencao
+  lr: 0.001
+  estados:
+  - qk_norm: true
+- arq: mamba2
+  lr: 0.003
+  estados:
+  - state_size: 4
+    expand: 2
+    head_dim: 32
+  - state_size: 32
+    expand: 2
+    head_dim: 32
+k:
+- 1
+regimes:
+- conteudo
+controle: false
+sementes:
+- 0

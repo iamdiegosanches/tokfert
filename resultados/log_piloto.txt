@@ -1,0 +1,241 @@
+state-spaces/mamba-130m-hf n=8 k=1: 0.645
+state-spaces/mamba-130m-hf n=8 k=2: 0.365
+state-spaces/mamba-130m-hf n=8 k=3: 0.165
+state-spaces/mamba-130m-hf n=16 k=1: 0.510
+state-spaces/mamba-130m-hf n=16 k=2: 0.155
+state-spaces/mamba-130m-hf n=16 k=3: 0.080
+state-spaces/mamba-130m-hf n=32 k=1: 0.190
+state-spaces/mamba-130m-hf n=32 k=2: 0.070
+state-spaces/mamba-130m-hf n=32 k=3: 0.015
+state-spaces/mamba-130m-hf n=64 k=1: 0.035
+state-spaces/mamba-130m-hf n=64 k=2: 0.025
+state-spaces/mamba-130m-hf n=64 k=3: 0.010
+state-spaces/mamba-130m-hf: 35s
+EleutherAI/pythia-160m n=8 k=1: 0.585
+EleutherAI/pythia-160m n=8 k=2: 0.450
+EleutherAI/pythia-160m n=8 k=3: 0.495
+EleutherAI/pythia-160m n=16 k=1: 0.510
+EleutherAI/pythia-160m n=16 k=2: 0.310
+EleutherAI/pythia-160m n=16 k=3: 0.355
+EleutherAI/pythia-160m n=32 k=1: 0.295
+EleutherAI/pythia-160m n=32 k=2: 0.240
+EleutherAI/pythia-160m n=32 k=3: 0.290
+EleutherAI/pythia-160m n=64 k=1: 0.230
+EleutherAI/pythia-160m n=64 k=2: 0.190
+EleutherAI/pythia-160m n=64 k=3: 0.300
+EleutherAI/pythia-160m: 7s
+state-spaces/mamba-370m-hf n=8 k=1: 0.660
+state-spaces/mamba-370m-hf n=8 k=2: 0.690
+state-spaces/mamba-370m-hf n=8 k=3: 0.450
+state-spaces/mamba-370m-hf n=16 k=1: 0.430
+state-spaces/mamba-370m-hf n=16 k=2: 0.415
+state-spaces/mamba-370m-hf n=16 k=3: 0.200
+state-spaces/mamba-370m-hf n=32 k=1: 0.280
+state-spaces/mamba-370m-hf n=32 k=2: 0.205
+state-spaces/mamba-370m-hf n=32 k=3: 0.020
+state-spaces/mamba-370m-hf n=64 k=1: 0.075
+state-spaces/mamba-370m-hf n=64 k=2: 0.035
+state-spaces/mamba-370m-hf n=64 k=3: 0.005
+state-spaces/mamba-370m-hf: 73s
+EleutherAI/pythia-410m n=8 k=1: 0.760
+EleutherAI/pythia-410m n=8 k=2: 0.745
+EleutherAI/pythia-410m n=8 k=3: 0.520
+EleutherAI/pythia-410m n=16 k=1: 0.760
+EleutherAI/pythia-410m n=16 k=2: 0.610
+EleutherAI/pythia-410m n=16 k=3: 0.405
+EleutherAI/pythia-410m n=32 k=1: 0.640
+EleutherAI/pythia-410m n=32 k=2: 0.500
+EleutherAI/pythia-410m n=32 k=3: 0.340
+EleutherAI/pythia-410m n=64 k=1: 0.460
+EleutherAI/pythia-410m n=64 k=2: 0.370
+EleutherAI/pythia-410m n=64 k=3: 0.185
+EleutherAI/pythia-410m: 17s
+state-spaces/mamba-790m-hf n=8 k=1: 0.630
+state-spaces/mamba-790m-hf n=8 k=2: 0.705
+state-spaces/mamba-790m-hf n=8 k=3: 0.365
+state-spaces/mamba-790m-hf n=16 k=1: 0.450
+state-spaces/mamba-790m-hf n=16 k=2: 0.395
+state-spaces/mamba-790m-hf n=16 k=3: 0.170
+state-spaces/mamba-790m-hf n=32 k=1: 0.245
+state-spaces/mamba-790m-hf n=32 k=2: 0.215
+state-spaces/mamba-790m-hf n=32 k=3: 0.075
+state-spaces/mamba-790m-hf n=64 k=1: 0.100
+state-spaces/mamba-790m-hf n=64 k=2: 0.060
+state-spaces/mamba-790m-hf n=64 k=3: 0.030
+state-spaces/mamba-790m-hf: 114s
+EleutherAI/pythia-1b n=8 k=1: 0.805
+EleutherAI/pythia-1b n=8 k=2: 0.735
+EleutherAI/pythia-1b n=8 k=3: 0.555
+EleutherAI/pythia-1b n=16 k=1: 0.835
+EleutherAI/pythia-1b n=16 k=2: 0.665
+EleutherAI/pythia-1b n=16 k=3: 0.570
+EleutherAI/pythia-1b n=32 k=1: 0.790
+EleutherAI/pythia-1b n=32 k=2: 0.635
+EleutherAI/pythia-1b n=32 k=3: 0.445
+EleutherAI/pythia-1b n=64 k=1: 0.690
+EleutherAI/pythia-1b n=64 k=2: 0.475
+EleutherAI/pythia-1b n=64 k=3: 0.350
+EleutherAI/pythia-1b: 39s
+state-spaces/mamba-1.4b-hf n=8 k=1: 0.705
+state-spaces/mamba-1.4b-hf n=8 k=2: 0.860
+state-spaces/mamba-1.4b-hf n=8 k=3: 0.600
+state-spaces/mamba-1.4b-hf n=16 k=1: 0.440
+state-spaces/mamba-1.4b-hf n=16 k=2: 0.440
+state-spaces/mamba-1.4b-hf n=16 k=3: 0.215
+state-spaces/mamba-1.4b-hf n=32 k=1: 0.145
+state-spaces/mamba-1.4b-hf n=32 k=2: 0.165
+state-spaces/mamba-1.4b-hf n=32 k=3: 0.020
+state-spaces/mamba-1.4b-hf n=64 k=1: 0.025
+state-spaces/mamba-1.4b-hf n=64 k=2: 0.060
+state-spaces/mamba-1.4b-hf n=64 k=3: 0.010
+state-spaces/mamba-1.4b-hf: 152s
+EleutherAI/pythia-1.4b n=8 k=1: 0.830
+EleutherAI/pythia-1.4b n=8 k=2: 0.785
+EleutherAI/pythia-1.4b n=8 k=3: 0.585
+EleutherAI/pythia-1.4b n=16 k=1: 0.825
+EleutherAI/pythia-1.4b n=16 k=2: 0.750
+EleutherAI/pythia-1.4b n=16 k=3: 0.395
+EleutherAI/pythia-1.4b n=32 k=1: 0.600
+EleutherAI/pythia-1.4b n=32 k=2: 0.550
+EleutherAI/pythia-1.4b n=32 k=3: 0.180
+EleutherAI/pythia-1.4b n=64 k=1: 0.440
+EleutherAI/pythia-1.4b n=64 k=2: 0.370
+EleutherAI/pythia-1.4b n=64 k=3: 0.130
+EleutherAI/pythia-1.4b: 56s
+state-spaces/mamba-2.8b-hf n=8 k=1: 0.635
+state-spaces/mamba-2.8b-hf n=8 k=2: 0.755
+state-spaces/mamba-2.8b-hf n=8 k=3: 0.480
+state-spaces/mamba-2.8b-hf n=16 k=1: 0.350
+state-spaces/mamba-2.8b-hf n=16 k=2: 0.410
+state-spaces/mamba-2.8b-hf n=16 k=3: 0.155
+state-spaces/mamba-2.8b-hf n=32 k=1: 0.130
+state-spaces/mamba-2.8b-hf n=32 k=2: 0.110
+state-spaces/mamba-2.8b-hf n=32 k=3: 0.015
+state-spaces/mamba-2.8b-hf n=64 k=1: 0.030
+state-spaces/mamba-2.8b-hf n=64 k=2: 0.020
+Traceback (most recent call last):
+  File "/home/diego/tokfert-pt/scripts/nivel0.py", line 64, in <module>
+    main()
+  File "/home/diego/tokfert-pt/scripts/nivel0.py", line 60, in main
+    args.f(args)
+  File "/home/diego/tokfert-pt/scripts/nivel0.py", line 21, in cmd_rodar
+    rodar(args.saida, args.tamanhos, ks=args.ks, n_pares=args.n_pares, n_amostras=args.amostras,
+  File "/home/diego/tokfert-pt/tokfert/nivel0/avaliar.py", line 75, in rodar
+    acertos = avaliar_modelo(modelo, ids, lote, device)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/tokfert/nivel0/avaliar.py", line 54, in avaliar_modelo
+    logits = modelo(input_ids=x).logits[:, -k:, :]
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/models/mamba/modeling_mamba.py", line 782, in forward
+    mamba_outputs = self.backbone(
+                    ^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/models/mamba/modeling_mamba.py", line 682, in forward
+    hidden_states = mixer_block(
+                    ^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/models/mamba/modeling_mamba.py", line 529, in forward
+    hidden_states = self.mixer(hidden_states, cache=cache, attention_mask=attention_mask)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/integrations/accelerate.py", line 1012, in wrapped
+    output = forward_func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/models/mamba/modeling_mamba.py", line 461, in forward
+    scan_result = mamba_selective_scan(
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/integrations/hub_kernels.py", line 1051, in wrapped
+    return implementation(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/diego/tokfert-pt/.venv/lib/python3.12/site-packages/transformers/models/mamba/modeling_mamba.py", line 266, in mamba_selective_scan
+    scan_output = torch.matmul(ssm_state.to(input_dtype), C[:, index, :].unsqueeze(-1))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 15.47 GiB of which 3.38 MiB is free. Including non-PyTorch memory, this process has 15.46 GiB memory in use. Of the allocated memory 14.39 GiB is allocated by PyTorch, and 823.23 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+16 execuções pendentes (0 já no arquivo)
+[1/16] atencao/e0 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=1.000 (190s)
+    n=64: acc_exata=1.000 (190s)
+[2/16] mamba2/e0 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=0.739 (237s)
+    n=64: acc_exata=0.265 (237s)
+[3/16] mamba2/e0 k=1 ctrl=False conteudo s=0 lr=0.003
+    n=16: acc_exata=0.996 (202s)
+    n=64: acc_exata=0.693 (202s)
+[4/16] mamba2/e1 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=0.969 (215s)
+    n=64: acc_exata=0.768 (215s)
+[5/16] mamba2/e1 k=1 ctrl=False conteudo s=0 lr=0.003
+    n=16: acc_exata=0.978 (201s)
+    n=64: acc_exata=0.777 (201s)
+[6/16] mamba2/e2 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=0.172 (207s)
+    n=64: acc_exata=0.011 (207s)
+[7/16] mamba2/e2 k=1 ctrl=False conteudo s=0 lr=0.003
+    n=16: acc_exata=0.993 (202s)
+    n=64: acc_exata=0.913 (202s)
+[8/16] gdn/e0 k=1 ctrl=False conteudo s=0 lr=0.0005
+    n=16: acc_exata=0.343 (267s)
+    n=64: acc_exata=0.102 (269s)
+[9/16] gdn/e0 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=0.045 (262s)
+    n=64: acc_exata=0.004 (262s)
+[10/16] gdn/e1 k=1 ctrl=False conteudo s=0 lr=0.0005
+    n=16: acc_exata=1.000 (262s)
+    n=64: acc_exata=0.878 (262s)
+[11/16] gdn/e1 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=1.000 (266s)
+    n=64: acc_exata=0.977 (266s)
+[12/16] gdn/e2 k=1 ctrl=False conteudo s=0 lr=0.0005
+    n=16: acc_exata=1.000 (307s)
+    n=64: acc_exata=1.000 (309s)
+[13/16] gdn/e2 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=1.000 (265s)
+    n=64: acc_exata=0.999 (265s)
+[14/16] hibrido/e0 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=0.993 (293s)
+    n=64: acc_exata=0.984 (293s)
+[15/16] hibrido/e1 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=0.995 (296s)
+    n=64: acc_exata=0.982 (296s)
+[16/16] hibrido/e2 k=1 ctrl=False conteudo s=0 lr=0.001
+    n=16: acc_exata=0.894 (295s)
+    n=64: acc_exata=0.644 (295s)

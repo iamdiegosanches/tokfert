@@ -1,0 +1,79 @@
+# Grade do Nível 1. Piloto: sementes 0-2. Final: --sementes 0 1 2 3 4.
+# LRs e estados da calibração em k = 1 (resultados/nivel1_lr.jsonl, 1 semente, 64 pares):
+#   Mamba-2, LR 3e-3: 2048 / 4096 / 8192 -> 69% / 78% / 91%
+#   GDN, LR 1e-3: 3072 / 4096 (2 cabeças, expand_v 0,5) / 4608 -> 97% / 91% / 98%; com 2048 não aprende
+#   Atenção, LR 1e-3 e QK-norm: 100%. Híbrido (controle positivo), LR 1e-3: 98% a 64%
+# Decisões da calibração de 25/11/2026 (resultados/calibracao.jsonl e resultados/profundidade.jsonl):
+# - 3 camadas para atenção, Mamba-2 e Gated DeltaNet: é a única profundidade em que as três aprendem.
+#   Com 2 camadas a GDN não aprende; com 4 a atenção trava num platô em qualquer LR.
+# - QK-norm na atenção: sem ela, a atenção com 3 camadas também trava (3% contra 99%).
+# - Híbrido 3:1 com 4 camadas (3 GDN + 1 atenção), só como controle positivo.
+# - Mistura de 4 a 64 pares por passo e 20.000 passos: com 2.000 passos e 64 pares fixos, nada aprendia.
+base:
+  W: 4096
+  d_model: 128
+  n_camadas: 3
+  batch: 128
+  passos: 20000
+  n_pares_treino:
+  - 4
+  - 8
+  - 16
+  - 32
+  - 64
+  n_pares_eval:
+  - 32
+  - 64
+  - 128
+  lotes_eval: 16
+  batch_eval: 64
+  n_distratores: 64
+  log_cada: 1000
+  backend: fla
+arquiteturas:
+- arq: atencao
+  lr: 0.001
+  estados:
+  - qk_norm: true
+- arq: mamba2
+  lr: 0.003
+  estados:
+  - state_size: 8
+    expand: 2
+    head_dim: 32
+  - state_size: 16
+    expand: 2
+    head_dim: 32
+  - state_size: 32
+    expand: 2
+    head_dim: 32
+- arq: gdn
+  lr: 0.001
+  estados: &id001
+  - num_heads: 3
+    head_dim: 32
+    expand_v: 1
+  - num_heads: 2
+    head_dim: 64
+    expand_v: 0.5
+  - num_heads: 2
+    head_dim: 48
+    expand_v: 1
+- arq: hibrido
+  lr: 0.001
+  n_camadas: 4
+  estados: *id001
+k:
+- 1
+- 2
+- 3
+- 4
+- 6
+regimes:
+- conteudo
+- tokens
+controle: true
+sementes:
+- 0
+- 1
+- 2

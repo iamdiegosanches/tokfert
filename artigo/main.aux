@@ -1,0 +1,130 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{bandarkar2026multilinguality}
+\citation{arora2023zoology,arora2024based,jelassi2024repeat,waleffe2024empirical}
+\citation{petrov2023unfairness}
+\citation{camara2026inherited}
+\citation{arora2024based}
+\citation{jelassi2024repeat}
+\citation{wang2025recency,yarden2026beyond}
+\citation{bandarkar2026multilinguality}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\citation{gu2023mamba}
+\citation{dao2024mamba2}
+\citation{yang2025gdn}
+\citation{lahoti2026mamba3}
+\citation{arora2023zoology}
+\citation{arora2024based}
+\citation{jelassi2024repeat}
+\citation{wang2025recency}
+\citation{yarden2026beyond}
+\citation{koren2026recall}
+\citation{rochau2026diagonal}
+\citation{ghriss2026kernelized}
+\citation{ali2023tokenizer}
+\citation{altintas2025toksuite}
+\citation{oh2024granularity}
+\citation{wang2024mambabyte}
+\citation{farib2026bangla}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Background and related work}{2}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Fixed-state sequence models.}{2}{section*.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Associative recall and its limits.}{2}{section*.2}\protected@file@percent }
+\citation{holm1979}
+\citation{gu2023mamba}
+\citation{biderman2023pythia}
+\citation{arora2023zoology}
+\@writefile{toc}{\contentsline {paragraph}{Tokenization and fertility.}{3}{section*.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Hypotheses and pre-registered criteria}{3}{section.3}\protected@file@percent }
+\newlabel{sec:hyp}{{3}{3}{Hypotheses and pre-registered criteria}{section.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Methods}{3}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Pretrained models}{3}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Synthetic recall with fixed content}{3}{subsection.4.2}\protected@file@percent }
+\newlabel{sec:task}{{4.2}{3}{Synthetic recall with fixed content}{subsection.4.2}{}}
+\@writefile{toc}{\contentsline {paragraph}{Task.}{3}{section*.4}\protected@file@percent }
+\citation{henry2020qknorm}
+\citation{fla}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Model configurations. State is the number of floats in the recurrent state of one layer. Non-embedding parameters at $k=1$.}}{4}{table.caption.8}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:configs}{{1}{4}{Model configurations. State is the number of floats in the recurrent state of one layer. Non-embedding parameters at $k=1$}{table.caption.8}{}}
+\@writefile{toc}{\contentsline {paragraph}{Distractor control.}{4}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Length regimes.}{4}{section*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Models.}{4}{section*.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Training and evaluation.}{4}{section*.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Grid.}{4}{section*.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Restart rule.}{4}{section*.11}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Pretrained models. Exact-match accuracy of Mamba and Pythia models on a phone book whose values carry the same content in 1, 2 or 3 GPT-NeoX tokens (200 prompts per point).}}{5}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:nivel0}{{1}{5}{Pretrained models. Exact-match accuracy of Mamba and Pythia models on a phone book whose values carry the same content in 1, 2 or 3 GPT-NeoX tokens (200 prompts per point)}{figure.caption.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Results}{5}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Pretrained models: no consistent signal}{5}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Synthetic experiment: the pre-registered criterion is not met}{5}{subsection.5.2}\protected@file@percent }
+\newlabel{sec:prereg}{{5.2}{5}{Synthetic experiment: the pre-registered criterion is not met}{subsection.5.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Exact-match accuracy with 64 pairs, real condition, content regime: mean over three seeds [min, max].}}{6}{table.caption.13}\protected@file@percent }
+\newlabel{tab:acc}{{2}{6}{Exact-match accuracy with 64 pairs, real condition, content regime: mean over three seeds [min, max]}{table.caption.13}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Accuracy against tokens per word $k$ (real condition, content regime, 64 pairs). Lines are means over three seeds and small dots are seeds; the dashed line is attention, repeated in each panel. The attention drop at $k=6$ comes from one seed whose loss was still decreasing at the end of training.}}{6}{figure.caption.14}\protected@file@percent }
+\newlabel{fig:main}{{2}{6}{Accuracy against tokens per word $k$ (real condition, content regime, 64 pairs). Lines are means over three seeds and small dots are seeds; the dashed line is attention, repeated in each panel. The attention drop at $k=6$ comes from one seed whose loss was still decreasing at the end of training}{figure.caption.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Exploratory: a threshold, not a slope}{6}{subsection.5.3}\protected@file@percent }
+\newlabel{sec:explor}{{5.3}{6}{Exploratory: a threshold, not a slope}{subsection.5.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Pre-registered descriptive test: linear slope of accuracy in $k$ (content regime, 64 pairs), difference from attention with a 95\% bootstrap interval over seeds, and Holm-adjusted $p$. Attention slope: $-$0.042.}}{7}{table.caption.15}\protected@file@percent }
+\newlabel{tab:prereg}{{3}{7}{Pre-registered descriptive test: linear slope of accuracy in $k$ (content regime, 64 pairs), difference from attention with a 95\% bootstrap interval over seeds, and Holm-adjusted $p$. Attention slope: \incAtt }{table.caption.15}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Exploratory contrast (not pre-registered): accuracy drop from $k=2$ to $k=6$, mean and per seed, and the mean minus the attention drop.}}{7}{table.caption.16}\protected@file@percent }
+\newlabel{tab:explor}{{4}{7}{Exploratory contrast (not pre-registered): accuracy drop from $k=2$ to $k=6$, mean and per seed, and the mean minus the attention drop}{table.caption.16}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Mechanism: composition rather than distance in Mamba-2}{7}{subsection.5.4}\protected@file@percent }
+\newlabel{sec:mech}{{5.4}{7}{Mechanism: composition rather than distance in Mamba-2}{subsection.5.4}{}}
+\citation{correa2024tucano,correa2026tucano2}
+\citation{kudo2018sentencepiece}
+\citation{wang2024mambabyte}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Mamba-2: real $k$-token words against a length-matched control in which each word is one token followed by $k-1$ random distractors (content regime, 64 pairs).}}{8}{figure.caption.17}\protected@file@percent }
+\newlabel{fig:mech}{{3}{8}{Mamba-2: real $k$-token words against a length-matched control in which each word is one token followed by $k-1$ random distractors (content regime, 64 pairs)}{figure.caption.17}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Real against control: linear slopes in $k$, their difference with a 95\% bootstrap interval over seeds, and the number of control runs that did not learn after the restart rule.}}{8}{table.caption.18}\protected@file@percent }
+\newlabel{tab:mech}{{5}{8}{Real against control: linear slopes in $k$, their difference with a 95\% bootstrap interval over seeds, and the number of control runs that did not learn after the restart rule}{table.caption.18}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}The tokens regime measures length extrapolation}{8}{subsection.5.5}\protected@file@percent }
+\citation{yarden2026beyond}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Discussion}{9}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{What the results say about real tokenizers.}{9}{section*.19}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Why composition?}{9}{section*.20}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.1}Deviations from the pre-registration}{9}{subsection.6.1}\protected@file@percent }
+\newlabel{sec:deviations}{{6.1}{9}{Deviations from the pre-registration}{subsection.6.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Pitfalls we hit}{9}{subsection.6.2}\protected@file@percent }
+\newlabel{sec:pitfalls}{{6.2}{9}{Pitfalls we hit}{subsection.6.2}{}}
+\bibstyle{plainnat}
+\bibdata{refs}
+\bibcite{farib2026bangla}{{1}{2026}{{al~Farib et~al.}}{{al~Farib, Meem, Islam, Arefin, and Anik}}}
+\bibcite{ali2023tokenizer}{{2}{2023}{{Ali et~al.}}{{Ali, Fromm, Thellmann, Rutmann, L{\"u}bbering, Leveling, Klug, Ebert, Doll, Buschhoff, Jain, Weber, Jurkschat, Abdelwahab, John, Ortiz~Suarez, Ostendorff, Weinbach, Sifa, Kesselheim, and Flores-Herr}}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3}Limitations}{10}{subsection.6.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}Conclusion}{10}{section.7}\protected@file@percent }
+\bibcite{altintas2025toksuite}{{3}{2025}{{Alt{\i }nta{\c {s}} et~al.}}{{Alt{\i }nta{\c {s}}, Ehghaghi, Lester, Liu, Zhao, Ciccone, and Raffel}}}
+\bibcite{arora2023zoology}{{4}{2023}{{Arora et~al.}}{{Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, and R{\'e}}}}
+\bibcite{arora2024based}{{5}{2024}{{Arora et~al.}}{{Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zinsley, Zou, Rudra, and R{\'e}}}}
+\bibcite{bandarkar2026multilinguality}{{6}{2026}{{Bandarkar et~al.}}{{Bandarkar, Hu, Yang, Fayyaz, and Peng}}}
+\bibcite{biderman2023pythia}{{7}{2023}{{Biderman et~al.}}{{Biderman, Schoelkopf, Anthony, Bradley, O'Brien, Hallahan, Khan, Purohit, Prashanth, Raff, Skowron, Sutawika, and van~der Wal}}}
+\bibcite{camara2026inherited}{{8}{2026}{{Camara}}{{}}}
+\bibcite{correa2024tucano}{{9}{2024}{{Corr{\^e}a et~al.}}{{Corr{\^e}a, Sen, Falk, and Fatimah}}}
+\bibcite{correa2026tucano2}{{10}{2026}{{Corr{\^e}a et~al.}}{{Corr{\^e}a, Sen, Fatimah, Falk, Landgraf, Kastner, and Flek}}}
+\bibcite{dao2024mamba2}{{11}{2024}{{Dao and Gu}}{{}}}
+\bibcite{ghriss2026kernelized}{{12}{2026}{{Ghriss and Chakraborty}}{{}}}
+\bibcite{gu2023mamba}{{13}{2023}{{Gu and Dao}}{{}}}
+\bibcite{henry2020qknorm}{{14}{2020}{{Henry et~al.}}{{Henry, Dachapally, Pawar, and Chen}}}
+\bibcite{holm1979}{{15}{1979}{{Holm}}{{}}}
+\bibcite{jelassi2024repeat}{{16}{2024}{{Jelassi et~al.}}{{Jelassi, Brandfonbrener, Kakade, and Malach}}}
+\bibcite{koren2026recall}{{17}{2026}{{Koren et~al.}}{{Koren, Ben-Kish, Giryes, Wolf, and Zimerman}}}
+\bibcite{kudo2018sentencepiece}{{18}{2018}{{Kudo and Richardson}}{{}}}
+\bibcite{lahoti2026mamba3}{{19}{2026}{{Lahoti et~al.}}{{Lahoti, Li, Chen, Wang, Bick, Kolter, Dao, and Gu}}}
+\bibcite{oh2024granularity}{{20}{2024}{{Oh and Schuler}}{{}}}
+\bibcite{petrov2023unfairness}{{21}{2023}{{Petrov et~al.}}{{Petrov, La~Malfa, Torr, and Bibi}}}
+\bibcite{rochau2026diagonal}{{22}{2026}{{Rochau}}{{}}}
+\bibcite{waleffe2024empirical}{{23}{2024}{{Waleffe et~al.}}{{Waleffe, Byeon, Riach, Norick, Korthikanti, Dao, Gu, Hatamizadeh, Singh, Narayanan, Kulshreshtha, Singh, Casper, Kautz, Shoeybi, and Catanzaro}}}
+\bibcite{wang2024mambabyte}{{24}{2024}{{Wang et~al.}}{{Wang, Gangavarapu, Yan, and Rush}}}
+\bibcite{wang2025recency}{{25}{2025}{{Wang et~al.}}{{Wang, Cai, Wang, Zhu, Srivastava, Wang, and Li}}}
+\bibcite{fla}{{26}{2024}{{Yang and Zhang}}{{}}}
+\bibcite{yang2025gdn}{{27}{2025}{{Yang et~al.}}{{Yang, Kautz, and Hatamizadeh}}}
+\bibcite{yarden2026beyond}{{28}{2026}{{Yarden et~al.}}{{Yarden, Ben-Artzy, and Schwartz}}}
+\@writefile{toc}{\contentsline {section}{\numberline {A}Tokens regime}{13}{appendix.A}\protected@file@percent }
+\newlabel{app:tokens}{{A}{13}{Tokens regime}{appendix.A}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Accuracy in the tokens regime (training token length matched to $k=1$), real condition, 64 pairs, mean over three seeds.}}{13}{table.caption.23}\protected@file@percent }
+\newlabel{tab:tokens}{{6}{13}{Accuracy in the tokens regime (training token length matched to $k=1$), real condition, 64 pairs, mean over three seeds}{table.caption.23}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {B}Pretrained-model slopes}{13}{appendix.B}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Pretrained models: slope of accuracy in tokens per value for Mamba and Pythia, difference (Mamba minus Pythia) and 95\% paired bootstrap interval over 200 prompts.}}{13}{table.caption.24}\protected@file@percent }
+\newlabel{tab:nivel0}{{7}{13}{Pretrained models: slope of accuracy in tokens per value for Mamba and Pythia, difference (Mamba minus Pythia) and 95\% paired bootstrap interval over 200 prompts}{table.caption.24}{}}
+\gdef \@abspage@last{13}

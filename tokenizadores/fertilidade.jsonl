@@ -1,0 +1,4 @@
+{"tokenizador": "sp_bpe_4k", "vocab": 4000, "tokens": 14995253, "palavras": 7741840, "bytes": 50000793, "fertilidade": 1.9369107343990577, "bytes_por_token": 3.334441439567575}
+{"tokenizador": "sp_bpe_16k", "vocab": 16000, "tokens": 11942970, "palavras": 7741840, "bytes": 50000793, "fertilidade": 1.542652651049363, "bytes_por_token": 4.186629707685777}
+{"tokenizador": "sp_bpe_64k", "vocab": 64000, "tokens": 10547302, "palavras": 7741840, "bytes": 50000793, "fertilidade": 1.3623766443119465, "bytes_por_token": 4.740624000336768}
+{"tokenizador": "pythia-160m", "vocab": 50277, "tokens": 15609979, "palavras": 7741840, "bytes": 50000793, "fertilidade": 2.0163138220371386, "bytes_por_token": 3.2031300618661946}

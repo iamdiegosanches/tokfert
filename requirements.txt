@@ -1,0 +1,18 @@
+# torch vem antes, do índice cu128 (a RTX 5070 Ti é Blackwell, sm_120):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Fixar as versões com `pip freeze > requirements-lock.txt` depois do primeiro smoke test.
+flash-linear-attention
+transformers
+datasets
+sentencepiece
+numpy
+pandas
+scipy
+statsmodels
+patsy
+pyyaml
+pytest
+# Opcional, para o Mamba-2 do mamba-ssm (backend: mamba_ssm) em vez do da fla:
+# mamba-ssm
+# causal-conv1d
+matplotlib>=3.8  # figuras do artigo

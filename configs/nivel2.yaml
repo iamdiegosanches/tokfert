@@ -1,0 +1,44 @@
+# Nível 2: pré-treino pequeno em português, orçamento igual em bytes.
+# GigaVerbo-v2 (Tucano 2): público, sem aceite de termos. Não tem licença única: vale a de cada
+# fonte listada no cartão do dataset, o que precisa constar no artigo.
+# Subconjuntos: edu_high (padrão, 76 GB, 16,2M docs), edu_medium (240 GB), edu_low (505 GB), nsfw.
+dados:
+  dataset: Polygl0t/gigaverbo-v2
+  config: edu_high
+  split: train
+  campo: text
+  dir: dados/gigaverbo
+  bytes_val: 50_000_000
+  bytes_treino: 42_000_000_000
+  bytes_amostra_tokenizador: 2_000_000_000
+tokenizadores:
+  dir: tokenizadores
+  vocabularios: [4000, 16000, 64000]
+  hf_extra: [EleutherAI/pythia-160m]   # GPT-NeoX como caso realista
+treino:
+  saida_dir: execucoes/nivel2
+  orcamento_bytes: 40_000_000_000   # ~10B tokens no tokenizador de 16K; recalibrar com a fertilidade medida
+  seq_len: 2048
+  lote: 16
+  acumulacao: 16
+  aquecimento: 2000
+  weight_decay: 0.1
+  log_cada: 50
+  validar_cada: 2000
+  salvar_cada: 1000
+  d_model: 768
+  n_camadas: 16                     # conferir com `nivel2.py contar` para ~125M fora do embedding
+  backend: fla
+arquiteturas:
+  atencao: {lr: 6.0e-4, estado: {num_heads: 12}}
+  gdn: {lr: 1.0e-3, estado: {num_heads: 6, head_dim: 128, expand_v: 1}}
+  hibrido: {lr: 1.0e-3, estado: {num_heads: 6, head_dim: 128, expand_v: 1, attn_num_heads: 12}}
+sementes: [0, 1, 2]
+avaliacao:
+  amostras: dados/agulhas_pt.jsonl
+  # Em bytes. O maior precisa caber em seq_len (2048) no tokenizador mais fino (~3 bytes/token no de 4K):
+  # conferir com `fertilidade` e ajustar. Contextos maiores pedem treino com seq_len maior.
+  comprimentos_bytes: [1000, 2000, 4000, 5500]
+  profundidades: [0.1, 0.5, 0.9]
+  n_agulhas: 4
+  n_por_celula: 50

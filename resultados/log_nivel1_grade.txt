@@ -1,0 +1,1923 @@
+=== grade completa começou: qua 25 nov 2026 22:58:29 -03 ===
+480 execuções pendentes (30 já no arquivo)
+[1/480] atencao/e0 k=2 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (211s)
+    n=64: acc_exata=1.000 (211s)
+    n=128: acc_exata=0.642 (211s)
+[2/480] atencao/e0 k=2 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (161s)
+    n=64: acc_exata=0.970 (161s)
+    n=128: acc_exata=0.384 (161s)
+[3/480] atencao/e0 k=2 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.098 (223s)
+    n=64: acc_exata=0.051 (223s)
+    n=128: acc_exata=0.002 (223s)
+[4/480] atencao/e0 k=2 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (175s)
+    n=64: acc_exata=0.452 (175s)
+    n=128: acc_exata=0.050 (175s)
+[5/480] mamba2/e0 k=2 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.804 (228s)
+    n=64: acc_exata=0.515 (228s)
+    n=128: acc_exata=0.008 (228s)
+[6/480] mamba2/e0 k=2 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.899 (177s)
+    n=64: acc_exata=0.159 (177s)
+    n=128: acc_exata=0.000 (177s)
+[7/480] mamba2/e0 k=2 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.805 (242s)
+    n=64: acc_exata=0.479 (242s)
+    n=128: acc_exata=0.104 (242s)
+[8/480] mamba2/e0 k=2 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.899 (191s)
+    n=64: acc_exata=0.196 (191s)
+    n=128: acc_exata=0.001 (191s)
+[9/480] mamba2/e1 k=2 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.964 (223s)
+    n=64: acc_exata=0.867 (223s)
+    n=128: acc_exata=0.467 (224s)
+[10/480] mamba2/e1 k=2 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.978 (183s)
+    n=64: acc_exata=0.608 (183s)
+    n=128: acc_exata=0.064 (183s)
+[11/480] mamba2/e1 k=2 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.932 (241s)
+    n=64: acc_exata=0.711 (241s)
+    n=128: acc_exata=0.251 (241s)
+[12/480] mamba2/e1 k=2 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.996 (188s)
+    n=64: acc_exata=0.600 (188s)
+    n=128: acc_exata=0.018 (188s)
+[13/480] mamba2/e2 k=2 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.999 (224s)
+    n=64: acc_exata=0.994 (224s)
+    n=128: acc_exata=0.657 (224s)
+[14/480] mamba2/e2 k=2 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.996 (182s)
+    n=64: acc_exata=0.646 (182s)
+    n=128: acc_exata=0.056 (182s)
+[15/480] mamba2/e2 k=2 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=1.000 (243s)
+    n=64: acc_exata=0.995 (243s)
+    n=128: acc_exata=0.774 (243s)
+[16/480] mamba2/e2 k=2 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.999 (193s)
+    n=64: acc_exata=0.921 (193s)
+    n=128: acc_exata=0.198 (193s)
+[17/480] gdn/e0 k=2 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.997 (285s)
+    n=64: acc_exata=0.961 (285s)
+    n=128: acc_exata=0.473 (285s)
+[18/480] gdn/e0 k=2 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.997 (240s)
+    n=64: acc_exata=0.639 (240s)
+    n=128: acc_exata=0.305 (240s)
+[19/480] gdn/e0 k=2 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.972 (306s)
+    n=64: acc_exata=0.755 (306s)
+    n=128: acc_exata=0.117 (306s)
+[20/480] gdn/e0 k=2 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.998 (253s)
+    n=64: acc_exata=0.334 (253s)
+    n=128: acc_exata=0.015 (253s)
+[21/480] gdn/e1 k=2 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.999 (275s)
+    n=64: acc_exata=0.974 (275s)
+    n=128: acc_exata=0.476 (275s)
+[22/480] gdn/e1 k=2 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (240s)
+    n=64: acc_exata=0.567 (240s)
+    n=128: acc_exata=0.218 (240s)
+[23/480] gdn/e1 k=2 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (305s)
+    n=64: acc_exata=0.996 (305s)
+    n=128: acc_exata=0.349 (305s)
+[24/480] gdn/e1 k=2 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (253s)
+    n=64: acc_exata=0.573 (253s)
+    n=128: acc_exata=0.215 (253s)
+[25/480] gdn/e2 k=2 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.997 (289s)
+    n=64: acc_exata=0.912 (289s)
+    n=128: acc_exata=0.439 (289s)
+[26/480] gdn/e2 k=2 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.994 (237s)
+    n=64: acc_exata=0.524 (238s)
+    n=128: acc_exata=0.257 (238s)
+[27/480] gdn/e2 k=2 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.999 (305s)
+    n=64: acc_exata=0.985 (305s)
+    n=128: acc_exata=0.393 (305s)
+[28/480] gdn/e2 k=2 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (248s)
+    n=64: acc_exata=0.578 (249s)
+    n=128: acc_exata=0.200 (249s)
+[29/480] hibrido/e0 k=2 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (320s)
+    n=64: acc_exata=1.000 (321s)
+    n=128: acc_exata=0.747 (321s)
+[30/480] hibrido/e0 k=2 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (273s)
+    n=64: acc_exata=0.816 (273s)
+    n=128: acc_exata=0.273 (273s)
+[31/480] hibrido/e0 k=2 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (351s)
+    n=64: acc_exata=1.000 (351s)
+    n=128: acc_exata=0.976 (351s)
+[32/480] hibrido/e0 k=2 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (286s)
+    n=64: acc_exata=0.968 (286s)
+    n=128: acc_exata=0.390 (286s)
+[33/480] hibrido/e1 k=2 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.990 (321s)
+    n=64: acc_exata=0.978 (321s)
+    n=128: acc_exata=0.529 (321s)
+[34/480] hibrido/e1 k=2 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (269s)
+    n=64: acc_exata=0.857 (270s)
+    n=128: acc_exata=0.291 (270s)
+[35/480] hibrido/e1 k=2 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (350s)
+    n=64: acc_exata=1.000 (350s)
+    n=128: acc_exata=0.930 (350s)
+[36/480] hibrido/e1 k=2 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (286s)
+    n=64: acc_exata=0.934 (286s)
+    n=128: acc_exata=0.406 (286s)
+[37/480] hibrido/e2 k=2 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (318s)
+    n=64: acc_exata=1.000 (318s)
+    n=128: acc_exata=0.722 (318s)
+[38/480] hibrido/e2 k=2 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (273s)
+    n=64: acc_exata=0.851 (273s)
+    n=128: acc_exata=0.295 (273s)
+[39/480] hibrido/e2 k=2 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (350s)
+    n=64: acc_exata=1.000 (350s)
+    n=128: acc_exata=0.946 (351s)
+[40/480] hibrido/e2 k=2 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=1.000 (286s)
+    n=64: acc_exata=0.987 (287s)
+    n=128: acc_exata=0.531 (287s)
+[41/480] atencao/e0 k=3 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (255s)
+    n=64: acc_exata=1.000 (255s)
+    n=128: acc_exata=0.926 (255s)
+[42/480] atencao/e0 k=3 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.657 (176s)
+    n=64: acc_exata=0.193 (176s)
+    n=128: acc_exata=0.008 (177s)
+[43/480] atencao/e0 k=3 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.099 (274s)
+    n=64: acc_exata=0.051 (274s)
+    n=128: acc_exata=0.002 (274s)
+[44/480] atencao/e0 k=3 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.013 (169s)
+    n=64: acc_exata=0.004 (170s)
+    n=128: acc_exata=0.001 (170s)
+[45/480] mamba2/e0 k=3 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.906 (270s)
+    n=64: acc_exata=0.661 (270s)
+    n=128: acc_exata=0.211 (270s)
+[46/480] mamba2/e0 k=3 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.082 (183s)
+    n=64: acc_exata=0.006 (183s)
+    n=128: acc_exata=0.001 (183s)
+[47/480] mamba2/e0 k=3 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.852 (296s)
+    n=64: acc_exata=0.463 (296s)
+    n=128: acc_exata=0.171 (297s)
+[48/480] mamba2/e0 k=3 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.678 (190s)
+    n=64: acc_exata=0.088 (190s)
+    n=128: acc_exata=0.000 (190s)
+[49/480] mamba2/e1 k=3 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.978 (267s)
+    n=64: acc_exata=0.930 (267s)
+    n=128: acc_exata=0.668 (267s)
+[50/480] mamba2/e1 k=3 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.706 (180s)
+    n=64: acc_exata=0.201 (180s)
+    n=128: acc_exata=0.012 (180s)
+[51/480] mamba2/e1 k=3 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.979 (294s)
+    n=64: acc_exata=0.834 (294s)
+    n=128: acc_exata=0.292 (294s)
+[52/480] mamba2/e1 k=3 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.960 (189s)
+    n=64: acc_exata=0.215 (189s)
+    n=128: acc_exata=0.001 (189s)
+[53/480] mamba2/e2 k=3 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.997 (271s)
+    n=64: acc_exata=0.985 (271s)
+    n=128: acc_exata=0.483 (271s)
+[54/480] mamba2/e2 k=3 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.953 (182s)
+    n=64: acc_exata=0.650 (182s)
+    n=128: acc_exata=0.223 (182s)
+[55/480] mamba2/e2 k=3 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.942 (299s)
+    n=64: acc_exata=0.710 (299s)
+    n=128: acc_exata=0.067 (299s)
+[56/480] mamba2/e2 k=3 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.861 (178s)
+    n=64: acc_exata=0.085 (178s)
+    n=128: acc_exata=0.000 (179s)
+[57/480] gdn/e0 k=3 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.986 (351s)
+    n=64: acc_exata=0.837 (351s)
+    n=128: acc_exata=0.183 (351s)
+[58/480] gdn/e0 k=3 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.934 (240s)
+    n=64: acc_exata=0.437 (240s)
+    n=128: acc_exata=0.037 (240s)
+[59/480] gdn/e0 k=3 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.996 (367s)
+    n=64: acc_exata=0.848 (367s)
+    n=128: acc_exata=0.227 (367s)
+[60/480] gdn/e0 k=3 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.764 (248s)
+    n=64: acc_exata=0.353 (248s)
+    n=128: acc_exata=0.127 (248s)
+[61/480] gdn/e1 k=3 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.997 (338s)
+    n=64: acc_exata=0.979 (338s)
+    n=128: acc_exata=0.305 (338s)
+[62/480] gdn/e1 k=3 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.710 (240s)
+    n=64: acc_exata=0.239 (240s)
+    n=128: acc_exata=0.008 (240s)
+[63/480] gdn/e1 k=3 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.018 (367s)
+    n=64: acc_exata=0.003 (367s)
+    n=128: acc_exata=0.001 (368s)
+[64/480] gdn/e1 k=3 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.985 (249s)
+    n=64: acc_exata=0.474 (249s)
+    n=128: acc_exata=0.090 (249s)
+[65/480] gdn/e2 k=3 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.989 (350s)
+    n=64: acc_exata=0.923 (350s)
+    n=128: acc_exata=0.581 (351s)
+[66/480] gdn/e2 k=3 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.957 (239s)
+    n=64: acc_exata=0.493 (239s)
+    n=128: acc_exata=0.046 (239s)
+[67/480] gdn/e2 k=3 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (368s)
+    n=64: acc_exata=0.998 (368s)
+    n=128: acc_exata=0.146 (368s)
+[68/480] gdn/e2 k=3 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.087 (248s)
+    n=64: acc_exata=0.002 (248s)
+    n=128: acc_exata=0.000 (249s)
+[69/480] hibrido/e0 k=3 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (402s)
+    n=64: acc_exata=1.000 (402s)
+    n=128: acc_exata=0.688 (402s)
+[70/480] hibrido/e0 k=3 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.981 (273s)
+    n=64: acc_exata=0.559 (273s)
+    n=128: acc_exata=0.126 (273s)
+[71/480] hibrido/e0 k=3 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.987 (432s)
+    n=64: acc_exata=0.974 (432s)
+    n=128: acc_exata=0.524 (432s)
+[72/480] hibrido/e0 k=3 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.988 (283s)
+    n=64: acc_exata=0.774 (283s)
+    n=128: acc_exata=0.244 (284s)
+[73/480] hibrido/e1 k=3 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (403s)
+    n=64: acc_exata=1.000 (403s)
+    n=128: acc_exata=0.701 (403s)
+[74/480] hibrido/e1 k=3 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.705 (275s)
+    n=64: acc_exata=0.320 (275s)
+    n=128: acc_exata=0.114 (275s)
+[75/480] hibrido/e1 k=3 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.992 (430s)
+    n=64: acc_exata=0.982 (430s)
+    n=128: acc_exata=0.630 (431s)
+[76/480] hibrido/e1 k=3 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.988 (283s)
+    n=64: acc_exata=0.406 (283s)
+    n=128: acc_exata=0.060 (283s)
+[77/480] hibrido/e2 k=3 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (401s)
+    n=64: acc_exata=0.999 (401s)
+    n=128: acc_exata=0.522 (401s)
+[78/480] hibrido/e2 k=3 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.931 (273s)
+    n=64: acc_exata=0.341 (273s)
+    n=128: acc_exata=0.058 (273s)
+[79/480] hibrido/e2 k=3 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.996 (431s)
+    n=64: acc_exata=0.988 (431s)
+    n=128: acc_exata=0.574 (432s)
+[80/480] hibrido/e2 k=3 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.967 (283s)
+    n=64: acc_exata=0.411 (283s)
+    n=128: acc_exata=0.096 (283s)
+[81/480] atencao/e0 k=4 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (313s)
+    n=64: acc_exata=1.000 (313s)
+    n=128: acc_exata=0.259 (313s)
+[82/480] atencao/e0 k=4 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.040 (163s)
+    n=64: acc_exata=0.000 (163s)
+    n=128: acc_exata=0.000 (163s)
+[83/480] atencao/e0 k=4 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.103 (330s)
+    n=64: acc_exata=0.053 (330s)
+    n=128: acc_exata=0.002 (330s)
+[84/480] atencao/e0 k=4 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.014 (168s)
+    n=64: acc_exata=0.002 (168s)
+    n=128: acc_exata=0.000 (168s)
+[85/480] mamba2/e0 k=4 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.572 (321s)
+    n=64: acc_exata=0.246 (321s)
+    n=128: acc_exata=0.029 (321s)
+[86/480] mamba2/e0 k=4 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.588 (183s)
+    n=64: acc_exata=0.102 (183s)
+    n=128: acc_exata=0.002 (183s)
+[87/480] mamba2/e0 k=4 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.934 (347s)
+    n=64: acc_exata=0.676 (347s)
+    n=128: acc_exata=0.130 (348s)
+[88/480] mamba2/e0 k=4 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.548 (188s)
+    n=64: acc_exata=0.028 (188s)
+    n=128: acc_exata=0.000 (188s)
+[89/480] mamba2/e1 k=4 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.933 (319s)
+    n=64: acc_exata=0.762 (319s)
+    n=128: acc_exata=0.123 (320s)
+[90/480] mamba2/e1 k=4 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.563 (184s)
+    n=64: acc_exata=0.120 (184s)
+    n=128: acc_exata=0.006 (184s)
+[91/480] mamba2/e1 k=4 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.940 (346s)
+    n=64: acc_exata=0.719 (346s)
+    n=128: acc_exata=0.269 (346s)
+[92/480] mamba2/e1 k=4 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.558 (186s)
+    n=64: acc_exata=0.048 (186s)
+    n=128: acc_exata=0.001 (187s)
+[93/480] mamba2/e2 k=4 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.954 (325s)
+    n=64: acc_exata=0.813 (325s)
+    n=128: acc_exata=0.295 (325s)
+[94/480] mamba2/e2 k=4 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.783 (184s)
+    n=64: acc_exata=0.147 (184s)
+    n=128: acc_exata=0.011 (184s)
+[95/480] mamba2/e2 k=4 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.995 (349s)
+    n=64: acc_exata=0.968 (349s)
+    n=128: acc_exata=0.328 (349s)
+[96/480] mamba2/e2 k=4 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.634 (189s)
+    n=64: acc_exata=0.217 (189s)
+    n=128: acc_exata=0.003 (189s)
+[97/480] gdn/e0 k=4 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.974 (418s)
+    n=64: acc_exata=0.758 (418s)
+    n=128: acc_exata=0.136 (419s)
+[98/480] gdn/e0 k=4 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.529 (237s)
+    n=64: acc_exata=0.226 (237s)
+    n=128: acc_exata=0.083 (237s)
+[99/480] gdn/e0 k=4 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.884 (438s)
+    n=64: acc_exata=0.513 (438s)
+    n=128: acc_exata=0.043 (438s)
+[100/480] gdn/e0 k=4 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.750 (248s)
+    n=64: acc_exata=0.308 (248s)
+    n=128: acc_exata=0.041 (248s)
+[101/480] gdn/e1 k=4 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.970 (417s)
+    n=64: acc_exata=0.837 (417s)
+    n=128: acc_exata=0.080 (418s)
+[102/480] gdn/e1 k=4 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.576 (241s)
+    n=64: acc_exata=0.216 (241s)
+    n=128: acc_exata=0.056 (241s)
+[103/480] gdn/e1 k=4 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.082 (434s)
+    n=64: acc_exata=0.022 (434s)
+    n=128: acc_exata=0.001 (435s)
+[104/480] gdn/e1 k=4 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.691 (243s)
+    n=64: acc_exata=0.162 (243s)
+    n=128: acc_exata=0.005 (244s)
+[105/480] gdn/e2 k=4 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.650 (417s)
+    n=64: acc_exata=0.269 (417s)
+    n=128: acc_exata=0.047 (418s)
+[106/480] gdn/e2 k=4 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.569 (235s)
+    n=64: acc_exata=0.206 (235s)
+    n=128: acc_exata=0.068 (235s)
+[107/480] gdn/e2 k=4 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.092 (434s)
+    n=64: acc_exata=0.044 (434s)
+    n=128: acc_exata=0.002 (434s)
+[108/480] gdn/e2 k=4 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.652 (246s)
+    n=64: acc_exata=0.123 (246s)
+    n=128: acc_exata=0.005 (247s)
+[109/480] hibrido/e0 k=4 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (485s)
+    n=64: acc_exata=1.000 (485s)
+    n=128: acc_exata=0.764 (485s)
+[110/480] hibrido/e0 k=4 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.740 (273s)
+    n=64: acc_exata=0.242 (273s)
+    n=128: acc_exata=0.037 (273s)
+[111/480] hibrido/e0 k=4 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (517s)
+    n=64: acc_exata=0.999 (517s)
+    n=128: acc_exata=0.640 (518s)
+[112/480] hibrido/e0 k=4 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.737 (280s)
+    n=64: acc_exata=0.234 (280s)
+    n=128: acc_exata=0.059 (280s)
+[113/480] hibrido/e1 k=4 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.999 (485s)
+    n=64: acc_exata=0.997 (485s)
+    n=128: acc_exata=0.413 (485s)
+[114/480] hibrido/e1 k=4 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.578 (273s)
+    n=64: acc_exata=0.245 (273s)
+    n=128: acc_exata=0.046 (274s)
+[115/480] hibrido/e1 k=4 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (516s)
+    n=64: acc_exata=1.000 (516s)
+    n=128: acc_exata=0.819 (516s)
+[116/480] hibrido/e1 k=4 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.904 (276s)
+    n=64: acc_exata=0.537 (277s)
+    n=128: acc_exata=0.122 (277s)
+[117/480] hibrido/e2 k=4 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.997 (483s)
+    n=64: acc_exata=0.967 (483s)
+    n=128: acc_exata=0.238 (483s)
+[118/480] hibrido/e2 k=4 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.721 (273s)
+    n=64: acc_exata=0.145 (273s)
+    n=128: acc_exata=0.006 (273s)
+[119/480] hibrido/e2 k=4 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (515s)
+    n=64: acc_exata=1.000 (515s)
+    n=128: acc_exata=0.866 (516s)
+[120/480] hibrido/e2 k=4 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.937 (280s)
+    n=64: acc_exata=0.411 (281s)
+    n=128: acc_exata=0.050 (281s)
+[121/480] atencao/e0 k=6 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (431s)
+    n=64: acc_exata=1.000 (432s)
+    n=128: acc_exata=0.392 (432s)
+[122/480] atencao/e0 k=6 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.032 (164s)
+    n=64: acc_exata=0.004 (164s)
+    n=128: acc_exata=0.001 (165s)
+[123/480] atencao/e0 k=6 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.103 (460s)
+    n=64: acc_exata=0.053 (460s)
+    n=128: acc_exata=0.002 (461s)
+[124/480] atencao/e0 k=6 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.000 (167s)
+    n=64: acc_exata=0.000 (167s)
+    n=128: acc_exata=0.000 (168s)
+[125/480] mamba2/e0 k=6 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.235 (446s)
+    n=64: acc_exata=0.045 (446s)
+    n=128: acc_exata=0.002 (446s)
+[126/480] mamba2/e0 k=6 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.004 (187s)
+    n=64: acc_exata=0.001 (187s)
+    n=128: acc_exata=0.000 (187s)
+[127/480] mamba2/e0 k=6 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.699 (471s)
+    n=64: acc_exata=0.336 (471s)
+    n=128: acc_exata=0.073 (472s)
+[128/480] mamba2/e0 k=6 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.106 (192s)
+    n=64: acc_exata=0.001 (192s)
+    n=128: acc_exata=0.000 (192s)
+[129/480] mamba2/e1 k=6 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.399 (444s)
+    n=64: acc_exata=0.153 (445s)
+    n=128: acc_exata=0.005 (445s)
+[130/480] mamba2/e1 k=6 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.073 (191s)
+    n=64: acc_exata=0.001 (191s)
+    n=128: acc_exata=0.000 (191s)
+[131/480] mamba2/e1 k=6 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.960 (471s)
+    n=64: acc_exata=0.685 (471s)
+    n=128: acc_exata=0.146 (471s)
+[132/480] mamba2/e1 k=6 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.204 (194s)
+    n=64: acc_exata=0.003 (194s)
+    n=128: acc_exata=0.000 (194s)
+[133/480] mamba2/e2 k=6 ctrl=False conteudo s=0 lr=0.003
+    n=32: acc_exata=0.867 (453s)
+    n=64: acc_exata=0.609 (453s)
+    n=128: acc_exata=0.096 (454s)
+[134/480] mamba2/e2 k=6 ctrl=False tokens s=0 lr=0.003
+    n=32: acc_exata=0.050 (190s)
+    n=64: acc_exata=0.001 (190s)
+    n=128: acc_exata=0.000 (190s)
+[135/480] mamba2/e2 k=6 ctrl=True conteudo s=0 lr=0.003
+    n=32: acc_exata=0.998 (480s)
+    n=64: acc_exata=0.943 (480s)
+    n=128: acc_exata=0.312 (480s)
+[136/480] mamba2/e2 k=6 ctrl=True tokens s=0 lr=0.003
+    n=32: acc_exata=0.354 (196s)
+    n=64: acc_exata=0.006 (196s)
+    n=128: acc_exata=0.000 (196s)
+[137/480] gdn/e0 k=6 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.953 (569s)
+    n=64: acc_exata=0.782 (569s)
+    n=128: acc_exata=0.095 (569s)
+[138/480] gdn/e0 k=6 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.274 (242s)
+    n=64: acc_exata=0.055 (242s)
+    n=128: acc_exata=0.009 (242s)
+[139/480] gdn/e0 k=6 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.521 (588s)
+    n=64: acc_exata=0.157 (588s)
+    n=128: acc_exata=0.008 (588s)
+[140/480] gdn/e0 k=6 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.093 (244s)
+    n=64: acc_exata=0.006 (245s)
+    n=128: acc_exata=0.001 (245s)
+[141/480] gdn/e1 k=6 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.751 (557s)
+    n=64: acc_exata=0.431 (557s)
+    n=128: acc_exata=0.218 (557s)
+[142/480] gdn/e1 k=6 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.337 (242s)
+    n=64: acc_exata=0.114 (242s)
+    n=128: acc_exata=0.018 (242s)
+[143/480] gdn/e1 k=6 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.051 (587s)
+    n=64: acc_exata=0.014 (587s)
+    n=128: acc_exata=0.001 (587s)
+[144/480] gdn/e1 k=6 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.008 (244s)
+    n=64: acc_exata=0.001 (244s)
+    n=128: acc_exata=0.000 (245s)
+[145/480] gdn/e2 k=6 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.792 (567s)
+    n=64: acc_exata=0.533 (568s)
+    n=128: acc_exata=0.096 (568s)
+[146/480] gdn/e2 k=6 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.358 (240s)
+    n=64: acc_exata=0.164 (240s)
+    n=128: acc_exata=0.072 (241s)
+[147/480] gdn/e2 k=6 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.090 (586s)
+    n=64: acc_exata=0.039 (586s)
+    n=128: acc_exata=0.003 (586s)
+[148/480] gdn/e2 k=6 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.712 (243s)
+    n=64: acc_exata=0.118 (243s)
+    n=128: acc_exata=0.004 (244s)
+[149/480] hibrido/e0 k=6 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (680s)
+    n=64: acc_exata=1.000 (680s)
+    n=128: acc_exata=0.664 (681s)
+[150/480] hibrido/e0 k=6 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.260 (275s)
+    n=64: acc_exata=0.076 (275s)
+    n=128: acc_exata=0.036 (275s)
+[151/480] hibrido/e0 k=6 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.120 (709s)
+    n=64: acc_exata=0.055 (709s)
+    n=128: acc_exata=0.002 (709s)
+[152/480] hibrido/e0 k=6 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.588 (276s)
+    n=64: acc_exata=0.145 (277s)
+    n=128: acc_exata=0.026 (277s)
+[153/480] hibrido/e1 k=6 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (679s)
+    n=64: acc_exata=1.000 (679s)
+    n=128: acc_exata=0.725 (679s)
+[154/480] hibrido/e1 k=6 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.218 (276s)
+    n=64: acc_exata=0.019 (277s)
+    n=128: acc_exata=0.001 (277s)
+[155/480] hibrido/e1 k=6 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=0.116 (710s)
+    n=64: acc_exata=0.053 (710s)
+    n=128: acc_exata=0.001 (711s)
+[156/480] hibrido/e1 k=6 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.202 (282s)
+    n=64: acc_exata=0.029 (282s)
+    n=128: acc_exata=0.003 (282s)
+[157/480] hibrido/e2 k=6 ctrl=False conteudo s=0 lr=0.001
+    n=32: acc_exata=0.999 (677s)
+    n=64: acc_exata=0.998 (677s)
+    n=128: acc_exata=0.285 (678s)
+[158/480] hibrido/e2 k=6 ctrl=False tokens s=0 lr=0.001
+    n=32: acc_exata=0.249 (275s)
+    n=64: acc_exata=0.087 (275s)
+    n=128: acc_exata=0.048 (276s)
+[159/480] hibrido/e2 k=6 ctrl=True conteudo s=0 lr=0.001
+    n=32: acc_exata=1.000 (709s)
+    n=64: acc_exata=1.000 (709s)
+    n=128: acc_exata=0.778 (710s)
+[160/480] hibrido/e2 k=6 ctrl=True tokens s=0 lr=0.001
+    n=32: acc_exata=0.547 (282s)
+    n=64: acc_exata=0.157 (282s)
+    n=128: acc_exata=0.029 (282s)
+[161/480] atencao/e0 k=2 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (194s)
+    n=64: acc_exata=1.000 (194s)
+    n=128: acc_exata=0.947 (194s)
+[162/480] atencao/e0 k=2 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (162s)
+    n=64: acc_exata=0.617 (162s)
+    n=128: acc_exata=0.197 (162s)
+[163/480] atencao/e0 k=2 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.096 (223s)
+    n=64: acc_exata=0.050 (223s)
+    n=128: acc_exata=0.002 (223s)
+[164/480] atencao/e0 k=2 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.999 (174s)
+    n=64: acc_exata=0.522 (174s)
+    n=128: acc_exata=0.134 (174s)
+[165/480] mamba2/e0 k=2 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.910 (217s)
+    n=64: acc_exata=0.729 (217s)
+    n=128: acc_exata=0.028 (217s)
+[166/480] mamba2/e0 k=2 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.869 (182s)
+    n=64: acc_exata=0.367 (182s)
+    n=128: acc_exata=0.012 (182s)
+[167/480] mamba2/e0 k=2 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.652 (240s)
+    n=64: acc_exata=0.359 (240s)
+    n=128: acc_exata=0.108 (240s)
+[168/480] mamba2/e0 k=2 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.873 (193s)
+    n=64: acc_exata=0.357 (193s)
+    n=128: acc_exata=0.013 (193s)
+[169/480] mamba2/e1 k=2 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.951 (216s)
+    n=64: acc_exata=0.836 (216s)
+    n=128: acc_exata=0.429 (216s)
+[170/480] mamba2/e1 k=2 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.951 (184s)
+    n=64: acc_exata=0.645 (184s)
+    n=128: acc_exata=0.120 (184s)
+[171/480] mamba2/e1 k=2 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.999 (242s)
+    n=64: acc_exata=0.973 (242s)
+    n=128: acc_exata=0.598 (242s)
+[172/480] mamba2/e1 k=2 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.970 (190s)
+    n=64: acc_exata=0.389 (190s)
+    n=128: acc_exata=0.013 (190s)
+[173/480] mamba2/e2 k=2 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.999 (219s)
+    n=64: acc_exata=0.995 (219s)
+    n=128: acc_exata=0.623 (219s)
+[174/480] mamba2/e2 k=2 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.998 (184s)
+    n=64: acc_exata=0.763 (184s)
+    n=128: acc_exata=0.143 (184s)
+[175/480] mamba2/e2 k=2 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.998 (244s)
+    n=64: acc_exata=0.976 (244s)
+    n=128: acc_exata=0.683 (244s)
+[176/480] mamba2/e2 k=2 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.998 (194s)
+    n=64: acc_exata=0.694 (194s)
+    n=128: acc_exata=0.033 (194s)
+[177/480] gdn/e0 k=2 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.977 (276s)
+    n=64: acc_exata=0.797 (276s)
+    n=128: acc_exata=0.365 (276s)
+[178/480] gdn/e0 k=2 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.939 (241s)
+    n=64: acc_exata=0.396 (241s)
+    n=128: acc_exata=0.041 (241s)
+[179/480] gdn/e0 k=2 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (305s)
+    n=64: acc_exata=0.000 (306s)
+    n=128: acc_exata=0.000 (306s)
+[180/480] gdn/e0 k=2 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.999 (252s)
+    n=64: acc_exata=0.512 (252s)
+    n=128: acc_exata=0.254 (252s)
+[181/480] gdn/e1 k=2 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.975 (277s)
+    n=64: acc_exata=0.811 (277s)
+    n=128: acc_exata=0.285 (277s)
+[182/480] gdn/e1 k=2 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.992 (240s)
+    n=64: acc_exata=0.475 (240s)
+    n=128: acc_exata=0.175 (240s)
+[183/480] gdn/e1 k=2 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (306s)
+    n=64: acc_exata=0.000 (306s)
+    n=128: acc_exata=0.000 (306s)
+[184/480] gdn/e1 k=2 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.997 (253s)
+    n=64: acc_exata=0.548 (253s)
+    n=128: acc_exata=0.201 (253s)
+[185/480] gdn/e2 k=2 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.994 (276s)
+    n=64: acc_exata=0.948 (276s)
+    n=128: acc_exata=0.485 (276s)
+[186/480] gdn/e2 k=2 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.999 (241s)
+    n=64: acc_exata=0.951 (241s)
+    n=128: acc_exata=0.455 (241s)
+[187/480] gdn/e2 k=2 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.007 (305s)
+    n=64: acc_exata=0.002 (305s)
+    n=128: acc_exata=0.002 (305s)
+[188/480] gdn/e2 k=2 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (252s)
+    n=64: acc_exata=0.291 (253s)
+    n=128: acc_exata=0.000 (253s)
+[189/480] hibrido/e0 k=2 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (321s)
+    n=64: acc_exata=1.000 (321s)
+    n=128: acc_exata=0.795 (321s)
+[190/480] hibrido/e0 k=2 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (274s)
+    n=64: acc_exata=0.827 (274s)
+    n=128: acc_exata=0.280 (274s)
+[191/480] hibrido/e0 k=2 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (350s)
+    n=64: acc_exata=1.000 (350s)
+    n=128: acc_exata=0.964 (350s)
+[192/480] hibrido/e0 k=2 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (287s)
+    n=64: acc_exata=0.984 (287s)
+    n=128: acc_exata=0.504 (287s)
+[193/480] hibrido/e1 k=2 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (322s)
+    n=64: acc_exata=1.000 (322s)
+    n=128: acc_exata=0.753 (322s)
+[194/480] hibrido/e1 k=2 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (274s)
+    n=64: acc_exata=0.869 (274s)
+    n=128: acc_exata=0.305 (274s)
+[195/480] hibrido/e1 k=2 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (350s)
+    n=64: acc_exata=1.000 (350s)
+    n=128: acc_exata=0.970 (350s)
+[196/480] hibrido/e1 k=2 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (285s)
+    n=64: acc_exata=0.979 (285s)
+    n=128: acc_exata=0.448 (286s)
+[197/480] hibrido/e2 k=2 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (321s)
+    n=64: acc_exata=1.000 (321s)
+    n=128: acc_exata=0.769 (321s)
+[198/480] hibrido/e2 k=2 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (274s)
+    n=64: acc_exata=0.861 (274s)
+    n=128: acc_exata=0.303 (274s)
+[199/480] hibrido/e2 k=2 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (350s)
+    n=64: acc_exata=1.000 (350s)
+    n=128: acc_exata=0.877 (350s)
+[200/480] hibrido/e2 k=2 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=1.000 (287s)
+    n=64: acc_exata=0.979 (287s)
+    n=128: acc_exata=0.424 (287s)
+[201/480] atencao/e0 k=3 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (244s)
+    n=64: acc_exata=1.000 (244s)
+    n=128: acc_exata=0.920 (244s)
+[202/480] atencao/e0 k=3 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.716 (156s)
+    n=64: acc_exata=0.011 (156s)
+    n=128: acc_exata=0.000 (156s)
+[203/480] atencao/e0 k=3 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.097 (274s)
+    n=64: acc_exata=0.051 (274s)
+    n=128: acc_exata=0.001 (274s)
+[204/480] atencao/e0 k=3 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.019 (166s)
+    n=64: acc_exata=0.011 (166s)
+    n=128: acc_exata=0.001 (166s)
+[205/480] mamba2/e0 k=3 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.726 (271s)
+    n=64: acc_exata=0.407 (271s)
+    n=128: acc_exata=0.082 (271s)
+[206/480] mamba2/e0 k=3 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.037 (183s)
+    n=64: acc_exata=0.003 (183s)
+    n=128: acc_exata=0.001 (183s)
+[207/480] mamba2/e0 k=3 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.744 (296s)
+    n=64: acc_exata=0.441 (296s)
+    n=128: acc_exata=0.163 (296s)
+[208/480] mamba2/e0 k=3 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.612 (187s)
+    n=64: acc_exata=0.256 (187s)
+    n=128: acc_exata=0.054 (187s)
+[209/480] mamba2/e1 k=3 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.983 (269s)
+    n=64: acc_exata=0.942 (269s)
+    n=128: acc_exata=0.689 (269s)
+[210/480] mamba2/e1 k=3 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.029 (178s)
+    n=64: acc_exata=0.002 (178s)
+    n=128: acc_exata=0.001 (178s)
+[211/480] mamba2/e1 k=3 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.983 (292s)
+    n=64: acc_exata=0.869 (292s)
+    n=128: acc_exata=0.372 (292s)
+[212/480] mamba2/e1 k=3 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.715 (185s)
+    n=64: acc_exata=0.325 (185s)
+    n=128: acc_exata=0.035 (185s)
+[213/480] mamba2/e2 k=3 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.998 (270s)
+    n=64: acc_exata=0.990 (270s)
+    n=128: acc_exata=0.715 (270s)
+[214/480] mamba2/e2 k=3 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.863 (184s)
+    n=64: acc_exata=0.470 (184s)
+    n=128: acc_exata=0.078 (184s)
+[215/480] mamba2/e2 k=3 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.955 (297s)
+    n=64: acc_exata=0.784 (297s)
+    n=128: acc_exata=0.189 (297s)
+[216/480] mamba2/e2 k=3 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.743 (191s)
+    n=64: acc_exata=0.067 (191s)
+    n=128: acc_exata=0.000 (191s)
+[217/480] gdn/e0 k=3 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.990 (334s)
+    n=64: acc_exata=0.926 (334s)
+    n=128: acc_exata=0.233 (335s)
+[218/480] gdn/e0 k=3 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.639 (239s)
+    n=64: acc_exata=0.042 (239s)
+    n=128: acc_exata=0.002 (239s)
+[219/480] gdn/e0 k=3 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (370s)
+    n=64: acc_exata=0.000 (370s)
+    n=128: acc_exata=0.000 (370s)
+[220/480] gdn/e0 k=3 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.932 (249s)
+    n=64: acc_exata=0.062 (249s)
+    n=128: acc_exata=0.000 (249s)
+[221/480] gdn/e1 k=3 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.996 (336s)
+    n=64: acc_exata=0.958 (337s)
+    n=128: acc_exata=0.301 (337s)
+[222/480] gdn/e1 k=3 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.894 (239s)
+    n=64: acc_exata=0.253 (239s)
+    n=128: acc_exata=0.031 (239s)
+[223/480] gdn/e1 k=3 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (366s)
+    n=64: acc_exata=0.000 (366s)
+    n=128: acc_exata=0.000 (366s)
+[224/480] gdn/e1 k=3 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.998 (248s)
+    n=64: acc_exata=0.571 (248s)
+    n=128: acc_exata=0.061 (248s)
+[225/480] gdn/e2 k=3 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.998 (338s)
+    n=64: acc_exata=0.976 (338s)
+    n=128: acc_exata=0.592 (338s)
+[226/480] gdn/e2 k=3 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.986 (237s)
+    n=64: acc_exata=0.435 (237s)
+    n=128: acc_exata=0.039 (237s)
+[227/480] gdn/e2 k=3 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.088 (366s)
+    n=64: acc_exata=0.041 (366s)
+    n=128: acc_exata=0.003 (366s)
+[228/480] gdn/e2 k=3 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.953 (249s)
+    n=64: acc_exata=0.371 (249s)
+    n=128: acc_exata=0.081 (250s)
+[229/480] hibrido/e0 k=3 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (402s)
+    n=64: acc_exata=1.000 (402s)
+    n=128: acc_exata=0.649 (403s)
+[230/480] hibrido/e0 k=3 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.985 (269s)
+    n=64: acc_exata=0.571 (269s)
+    n=128: acc_exata=0.142 (269s)
+[231/480] hibrido/e0 k=3 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (429s)
+    n=64: acc_exata=1.000 (430s)
+    n=128: acc_exata=0.904 (430s)
+[232/480] hibrido/e0 k=3 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.989 (281s)
+    n=64: acc_exata=0.590 (281s)
+    n=128: acc_exata=0.079 (281s)
+[233/480] hibrido/e1 k=3 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (399s)
+    n=64: acc_exata=1.000 (400s)
+    n=128: acc_exata=0.765 (400s)
+[234/480] hibrido/e1 k=3 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.969 (274s)
+    n=64: acc_exata=0.578 (274s)
+    n=128: acc_exata=0.069 (275s)
+[235/480] hibrido/e1 k=3 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (432s)
+    n=64: acc_exata=1.000 (432s)
+    n=128: acc_exata=0.923 (432s)
+[236/480] hibrido/e1 k=3 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.956 (281s)
+    n=64: acc_exata=0.309 (281s)
+    n=128: acc_exata=0.055 (281s)
+[237/480] hibrido/e2 k=3 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.999 (400s)
+    n=64: acc_exata=0.997 (400s)
+    n=128: acc_exata=0.540 (400s)
+[238/480] hibrido/e2 k=3 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.831 (268s)
+    n=64: acc_exata=0.374 (269s)
+    n=128: acc_exata=0.101 (269s)
+[239/480] hibrido/e2 k=3 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (429s)
+    n=64: acc_exata=1.000 (429s)
+    n=128: acc_exata=0.909 (429s)
+[240/480] hibrido/e2 k=3 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.998 (281s)
+    n=64: acc_exata=0.580 (281s)
+    n=128: acc_exata=0.102 (282s)
+[241/480] atencao/e0 k=4 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (298s)
+    n=64: acc_exata=1.000 (298s)
+    n=128: acc_exata=0.558 (298s)
+[242/480] atencao/e0 k=4 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.413 (158s)
+    n=64: acc_exata=0.019 (158s)
+    n=128: acc_exata=0.001 (158s)
+[243/480] atencao/e0 k=4 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.105 (330s)
+    n=64: acc_exata=0.051 (330s)
+    n=128: acc_exata=0.001 (330s)
+[244/480] atencao/e0 k=4 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.356 (165s)
+    n=64: acc_exata=0.030 (165s)
+    n=128: acc_exata=0.002 (165s)
+[245/480] mamba2/e0 k=4 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.817 (317s)
+    n=64: acc_exata=0.458 (317s)
+    n=128: acc_exata=0.003 (317s)
+[246/480] mamba2/e0 k=4 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.300 (179s)
+    n=64: acc_exata=0.022 (179s)
+    n=128: acc_exata=0.002 (179s)
+[247/480] mamba2/e0 k=4 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.870 (346s)
+    n=64: acc_exata=0.581 (346s)
+    n=128: acc_exata=0.117 (346s)
+[248/480] mamba2/e0 k=4 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.425 (185s)
+    n=64: acc_exata=0.065 (185s)
+    n=128: acc_exata=0.000 (185s)
+[249/480] mamba2/e1 k=4 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.774 (319s)
+    n=64: acc_exata=0.464 (319s)
+    n=128: acc_exata=0.111 (319s)
+[250/480] mamba2/e1 k=4 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.601 (182s)
+    n=64: acc_exata=0.143 (183s)
+    n=128: acc_exata=0.010 (183s)
+[251/480] mamba2/e1 k=4 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.990 (345s)
+    n=64: acc_exata=0.877 (345s)
+    n=128: acc_exata=0.387 (345s)
+[252/480] mamba2/e1 k=4 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.730 (187s)
+    n=64: acc_exata=0.062 (187s)
+    n=128: acc_exata=0.000 (187s)
+[253/480] mamba2/e2 k=4 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.935 (321s)
+    n=64: acc_exata=0.790 (321s)
+    n=128: acc_exata=0.115 (321s)
+[254/480] mamba2/e2 k=4 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.807 (181s)
+    n=64: acc_exata=0.192 (181s)
+    n=128: acc_exata=0.017 (181s)
+[255/480] mamba2/e2 k=4 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.811 (350s)
+    n=64: acc_exata=0.638 (350s)
+    n=128: acc_exata=0.142 (350s)
+[256/480] mamba2/e2 k=4 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.765 (183s)
+    n=64: acc_exata=0.113 (183s)
+    n=128: acc_exata=0.000 (183s)
+[257/480] gdn/e0 k=4 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.968 (405s)
+    n=64: acc_exata=0.804 (405s)
+    n=128: acc_exata=0.074 (405s)
+[258/480] gdn/e0 k=4 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.619 (239s)
+    n=64: acc_exata=0.134 (239s)
+    n=128: acc_exata=0.017 (239s)
+[259/480] gdn/e0 k=4 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (437s)
+    n=64: acc_exata=0.000 (437s)
+    n=128: acc_exata=0.000 (437s)
+[260/480] gdn/e0 k=4 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.126 (244s)
+    n=64: acc_exata=0.010 (244s)
+    n=128: acc_exata=0.001 (244s)
+[261/480] gdn/e1 k=4 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.981 (403s)
+    n=64: acc_exata=0.862 (404s)
+    n=128: acc_exata=0.057 (404s)
+[262/480] gdn/e1 k=4 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.736 (239s)
+    n=64: acc_exata=0.168 (239s)
+    n=128: acc_exata=0.008 (239s)
+[263/480] gdn/e1 k=4 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (433s)
+    n=64: acc_exata=0.000 (433s)
+    n=128: acc_exata=0.000 (433s)
+[264/480] gdn/e1 k=4 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.744 (244s)
+    n=64: acc_exata=0.083 (244s)
+    n=128: acc_exata=0.004 (244s)
+[265/480] gdn/e2 k=4 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.884 (403s)
+    n=64: acc_exata=0.471 (404s)
+    n=128: acc_exata=0.111 (404s)
+[266/480] gdn/e2 k=4 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.561 (238s)
+    n=64: acc_exata=0.172 (238s)
+    n=128: acc_exata=0.058 (238s)
+[267/480] gdn/e2 k=4 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.009 (432s)
+    n=64: acc_exata=0.003 (433s)
+    n=128: acc_exata=0.001 (433s)
+[268/480] gdn/e2 k=4 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.069 (242s)
+    n=64: acc_exata=0.003 (242s)
+    n=128: acc_exata=0.000 (243s)
+[269/480] hibrido/e0 k=4 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.908 (485s)
+    n=64: acc_exata=0.668 (485s)
+    n=128: acc_exata=0.151 (486s)
+[270/480] hibrido/e0 k=4 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.642 (268s)
+    n=64: acc_exata=0.076 (268s)
+    n=128: acc_exata=0.004 (268s)
+[271/480] hibrido/e0 k=4 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.819 (514s)
+    n=64: acc_exata=0.660 (514s)
+    n=128: acc_exata=0.247 (514s)
+[272/480] hibrido/e0 k=4 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.899 (277s)
+    n=64: acc_exata=0.464 (277s)
+    n=128: acc_exata=0.089 (277s)
+[273/480] hibrido/e1 k=4 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (483s)
+    n=64: acc_exata=1.000 (483s)
+    n=128: acc_exata=0.697 (484s)
+[274/480] hibrido/e1 k=4 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.565 (267s)
+    n=64: acc_exata=0.155 (267s)
+    n=128: acc_exata=0.018 (267s)
+[275/480] hibrido/e1 k=4 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (515s)
+    n=64: acc_exata=1.000 (516s)
+    n=128: acc_exata=0.931 (516s)
+[276/480] hibrido/e1 k=4 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.858 (278s)
+    n=64: acc_exata=0.254 (278s)
+    n=128: acc_exata=0.026 (278s)
+[277/480] hibrido/e2 k=4 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.981 (483s)
+    n=64: acc_exata=0.883 (483s)
+    n=128: acc_exata=0.117 (483s)
+[278/480] hibrido/e2 k=4 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.709 (275s)
+    n=64: acc_exata=0.068 (275s)
+    n=128: acc_exata=0.002 (275s)
+[279/480] hibrido/e2 k=4 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (514s)
+    n=64: acc_exata=1.000 (514s)
+    n=128: acc_exata=0.802 (514s)
+[280/480] hibrido/e2 k=4 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.954 (276s)
+    n=64: acc_exata=0.596 (277s)
+    n=128: acc_exata=0.123 (277s)
+[281/480] atencao/e0 k=6 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.412 (431s)
+    n=64: acc_exata=0.330 (431s)
+    n=128: acc_exata=0.005 (431s)
+[282/480] atencao/e0 k=6 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.020 (164s)
+    n=64: acc_exata=0.000 (164s)
+    n=128: acc_exata=0.000 (164s)
+[283/480] atencao/e0 k=6 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.098 (461s)
+    n=64: acc_exata=0.051 (461s)
+    n=128: acc_exata=0.002 (462s)
+[284/480] atencao/e0 k=6 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.000 (164s)
+    n=64: acc_exata=0.000 (164s)
+    n=128: acc_exata=0.000 (164s)
+[285/480] mamba2/e0 k=6 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.180 (445s)
+    n=64: acc_exata=0.030 (445s)
+    n=128: acc_exata=0.003 (445s)
+[286/480] mamba2/e0 k=6 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.016 (191s)
+    n=64: acc_exata=0.000 (191s)
+    n=128: acc_exata=0.000 (191s)
+[287/480] mamba2/e0 k=6 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.000 (470s)
+    n=64: acc_exata=0.000 (470s)
+    n=128: acc_exata=0.000 (470s)
+[288/480] mamba2/e0 k=6 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.017 (192s)
+    n=64: acc_exata=0.000 (192s)
+    n=128: acc_exata=0.000 (193s)
+[289/480] mamba2/e1 k=6 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.164 (444s)
+    n=64: acc_exata=0.030 (444s)
+    n=128: acc_exata=0.003 (445s)
+[290/480] mamba2/e1 k=6 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.002 (191s)
+    n=64: acc_exata=0.000 (191s)
+    n=128: acc_exata=0.000 (191s)
+[291/480] mamba2/e1 k=6 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.953 (469s)
+    n=64: acc_exata=0.812 (470s)
+    n=128: acc_exata=0.218 (470s)
+[292/480] mamba2/e1 k=6 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.142 (193s)
+    n=64: acc_exata=0.000 (194s)
+    n=128: acc_exata=0.000 (194s)
+[293/480] mamba2/e2 k=6 ctrl=False conteudo s=1 lr=0.003
+    n=32: acc_exata=0.890 (453s)
+    n=64: acc_exata=0.645 (453s)
+    n=128: acc_exata=0.102 (454s)
+[294/480] mamba2/e2 k=6 ctrl=False tokens s=1 lr=0.003
+    n=32: acc_exata=0.181 (192s)
+    n=64: acc_exata=0.002 (192s)
+    n=128: acc_exata=0.000 (192s)
+[295/480] mamba2/e2 k=6 ctrl=True conteudo s=1 lr=0.003
+    n=32: acc_exata=0.990 (480s)
+    n=64: acc_exata=0.891 (480s)
+    n=128: acc_exata=0.342 (480s)
+[296/480] mamba2/e2 k=6 ctrl=True tokens s=1 lr=0.003
+    n=32: acc_exata=0.448 (194s)
+    n=64: acc_exata=0.028 (194s)
+    n=128: acc_exata=0.001 (194s)
+[297/480] gdn/e0 k=6 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.872 (556s)
+    n=64: acc_exata=0.550 (557s)
+    n=128: acc_exata=0.085 (557s)
+[298/480] gdn/e0 k=6 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.336 (239s)
+    n=64: acc_exata=0.156 (240s)
+    n=128: acc_exata=0.039 (240s)
+[299/480] gdn/e0 k=6 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (588s)
+    n=64: acc_exata=0.000 (589s)
+    n=128: acc_exata=0.000 (589s)
+[300/480] gdn/e0 k=6 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.004 (243s)
+    n=64: acc_exata=0.001 (243s)
+    n=128: acc_exata=0.001 (244s)
+[301/480] gdn/e1 k=6 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.974 (556s)
+    n=64: acc_exata=0.865 (557s)
+    n=128: acc_exata=0.078 (557s)
+[302/480] gdn/e1 k=6 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.220 (242s)
+    n=64: acc_exata=0.008 (242s)
+    n=128: acc_exata=0.000 (243s)
+[303/480] gdn/e1 k=6 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.000 (587s)
+    n=64: acc_exata=0.000 (587s)
+    n=128: acc_exata=0.000 (587s)
+[304/480] gdn/e1 k=6 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.003 (245s)
+    n=64: acc_exata=0.001 (246s)
+    n=128: acc_exata=0.000 (246s)
+[305/480] gdn/e2 k=6 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.460 (556s)
+    n=64: acc_exata=0.208 (556s)
+    n=128: acc_exata=0.020 (557s)
+[306/480] gdn/e2 k=6 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.388 (239s)
+    n=64: acc_exata=0.194 (239s)
+    n=128: acc_exata=0.097 (240s)
+[307/480] gdn/e2 k=6 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.007 (586s)
+    n=64: acc_exata=0.002 (586s)
+    n=128: acc_exata=0.001 (586s)
+[308/480] gdn/e2 k=6 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.002 (241s)
+    n=64: acc_exata=0.001 (241s)
+    n=128: acc_exata=0.000 (242s)
+[309/480] hibrido/e0 k=6 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=0.999 (680s)
+    n=64: acc_exata=0.996 (680s)
+    n=128: acc_exata=0.152 (680s)
+[310/480] hibrido/e0 k=6 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.396 (276s)
+    n=64: acc_exata=0.120 (276s)
+    n=128: acc_exata=0.058 (277s)
+[311/480] hibrido/e0 k=6 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.114 (709s)
+    n=64: acc_exata=0.054 (709s)
+    n=128: acc_exata=0.005 (709s)
+[312/480] hibrido/e0 k=6 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.815 (276s)
+    n=64: acc_exata=0.278 (276s)
+    n=128: acc_exata=0.029 (277s)
+[313/480] hibrido/e1 k=6 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (679s)
+    n=64: acc_exata=1.000 (679s)
+    n=128: acc_exata=0.700 (679s)
+[314/480] hibrido/e1 k=6 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.174 (276s)
+    n=64: acc_exata=0.008 (276s)
+    n=128: acc_exata=0.000 (276s)
+[315/480] hibrido/e1 k=6 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.857 (710s)
+    n=64: acc_exata=0.678 (710s)
+    n=128: acc_exata=0.176 (711s)
+[316/480] hibrido/e1 k=6 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.768 (275s)
+    n=64: acc_exata=0.291 (276s)
+    n=128: acc_exata=0.041 (276s)
+[317/480] hibrido/e2 k=6 ctrl=False conteudo s=1 lr=0.001
+    n=32: acc_exata=1.000 (679s)
+    n=64: acc_exata=1.000 (679s)
+    n=128: acc_exata=0.704 (679s)
+[318/480] hibrido/e2 k=6 ctrl=False tokens s=1 lr=0.001
+    n=32: acc_exata=0.248 (276s)
+    n=64: acc_exata=0.017 (277s)
+    n=128: acc_exata=0.002 (277s)
+[319/480] hibrido/e2 k=6 ctrl=True conteudo s=1 lr=0.001
+    n=32: acc_exata=0.997 (709s)
+    n=64: acc_exata=0.964 (709s)
+    n=128: acc_exata=0.388 (709s)
+[320/480] hibrido/e2 k=6 ctrl=True tokens s=1 lr=0.001
+    n=32: acc_exata=0.771 (281s)
+    n=64: acc_exata=0.318 (281s)
+    n=128: acc_exata=0.050 (282s)
+[321/480] atencao/e0 k=2 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (193s)
+    n=64: acc_exata=1.000 (193s)
+    n=128: acc_exata=0.578 (194s)
+[322/480] atencao/e0 k=2 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=1.000 (162s)
+    n=64: acc_exata=0.654 (162s)
+    n=128: acc_exata=0.215 (162s)
+[323/480] atencao/e0 k=2 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (222s)
+    n=64: acc_exata=0.999 (222s)
+    n=128: acc_exata=0.459 (222s)
+[324/480] atencao/e0 k=2 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.099 (172s)
+    n=64: acc_exata=0.007 (172s)
+    n=128: acc_exata=0.001 (173s)
+[325/480] mamba2/e0 k=2 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.894 (216s)
+    n=64: acc_exata=0.607 (216s)
+    n=128: acc_exata=0.130 (216s)
+[326/480] mamba2/e0 k=2 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.722 (182s)
+    n=64: acc_exata=0.082 (183s)
+    n=128: acc_exata=0.001 (183s)
+[327/480] mamba2/e0 k=2 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.923 (243s)
+    n=64: acc_exata=0.569 (243s)
+    n=128: acc_exata=0.244 (243s)
+[328/480] mamba2/e0 k=2 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.674 (190s)
+    n=64: acc_exata=0.281 (190s)
+    n=128: acc_exata=0.047 (190s)
+[329/480] mamba2/e1 k=2 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.963 (217s)
+    n=64: acc_exata=0.822 (217s)
+    n=128: acc_exata=0.400 (217s)
+[330/480] mamba2/e1 k=2 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.551 (185s)
+    n=64: acc_exata=0.136 (185s)
+    n=128: acc_exata=0.005 (185s)
+[331/480] mamba2/e1 k=2 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.984 (239s)
+    n=64: acc_exata=0.834 (239s)
+    n=128: acc_exata=0.305 (239s)
+[332/480] mamba2/e1 k=2 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.990 (196s)
+    n=64: acc_exata=0.529 (196s)
+    n=128: acc_exata=0.050 (196s)
+[333/480] mamba2/e2 k=2 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.999 (219s)
+    n=64: acc_exata=0.995 (219s)
+    n=128: acc_exata=0.632 (219s)
+[334/480] mamba2/e2 k=2 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.995 (183s)
+    n=64: acc_exata=0.734 (183s)
+    n=128: acc_exata=0.032 (183s)
+[335/480] mamba2/e2 k=2 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=1.000 (243s)
+    n=64: acc_exata=0.994 (243s)
+    n=128: acc_exata=0.456 (243s)
+[336/480] mamba2/e2 k=2 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.999 (196s)
+    n=64: acc_exata=0.907 (196s)
+    n=128: acc_exata=0.112 (196s)
+[337/480] gdn/e0 k=2 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (278s)
+    n=64: acc_exata=0.963 (278s)
+    n=128: acc_exata=0.543 (278s)
+[338/480] gdn/e0 k=2 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.998 (242s)
+    n=64: acc_exata=0.893 (242s)
+    n=128: acc_exata=0.438 (242s)
+[339/480] gdn/e0 k=2 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.996 (307s)
+    n=64: acc_exata=0.799 (307s)
+    n=128: acc_exata=0.030 (307s)
+[340/480] gdn/e0 k=2 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.857 (255s)
+    n=64: acc_exata=0.072 (255s)
+    n=128: acc_exata=0.000 (255s)
+[341/480] gdn/e1 k=2 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.982 (278s)
+    n=64: acc_exata=0.897 (278s)
+    n=128: acc_exata=0.284 (278s)
+[342/480] gdn/e1 k=2 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.999 (242s)
+    n=64: acc_exata=0.917 (242s)
+    n=128: acc_exata=0.428 (242s)
+[343/480] gdn/e1 k=2 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.997 (307s)
+    n=64: acc_exata=0.938 (307s)
+    n=128: acc_exata=0.368 (307s)
+[344/480] gdn/e1 k=2 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.999 (255s)
+    n=64: acc_exata=0.547 (255s)
+    n=128: acc_exata=0.190 (255s)
+[345/480] gdn/e2 k=2 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (277s)
+    n=64: acc_exata=0.978 (277s)
+    n=128: acc_exata=0.611 (277s)
+[346/480] gdn/e2 k=2 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.998 (242s)
+    n=64: acc_exata=0.868 (242s)
+    n=128: acc_exata=0.099 (242s)
+[347/480] gdn/e2 k=2 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (307s)
+    n=64: acc_exata=0.890 (307s)
+    n=128: acc_exata=0.310 (307s)
+[348/480] gdn/e2 k=2 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.999 (255s)
+    n=64: acc_exata=0.504 (255s)
+    n=128: acc_exata=0.156 (255s)
+[349/480] hibrido/e0 k=2 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.988 (323s)
+    n=64: acc_exata=0.972 (323s)
+    n=128: acc_exata=0.580 (324s)
+[350/480] hibrido/e0 k=2 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=1.000 (276s)
+    n=64: acc_exata=0.844 (276s)
+    n=128: acc_exata=0.304 (277s)
+[351/480] hibrido/e0 k=2 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (352s)
+    n=64: acc_exata=1.000 (352s)
+    n=128: acc_exata=0.969 (352s)
+[352/480] hibrido/e0 k=2 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.992 (288s)
+    n=64: acc_exata=0.750 (288s)
+    n=128: acc_exata=0.242 (288s)
+[353/480] hibrido/e1 k=2 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (323s)
+    n=64: acc_exata=1.000 (323s)
+    n=128: acc_exata=0.612 (324s)
+[354/480] hibrido/e1 k=2 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.999 (276s)
+    n=64: acc_exata=0.808 (276s)
+    n=128: acc_exata=0.264 (277s)
+[355/480] hibrido/e1 k=2 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (352s)
+    n=64: acc_exata=1.000 (352s)
+    n=128: acc_exata=0.825 (353s)
+[356/480] hibrido/e1 k=2 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=1.000 (289s)
+    n=64: acc_exata=0.930 (289s)
+    n=128: acc_exata=0.312 (289s)
+[357/480] hibrido/e2 k=2 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (323s)
+    n=64: acc_exata=1.000 (323s)
+    n=128: acc_exata=0.760 (323s)
+[358/480] hibrido/e2 k=2 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=1.000 (276s)
+    n=64: acc_exata=0.775 (276s)
+    n=128: acc_exata=0.240 (276s)
+[359/480] hibrido/e2 k=2 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (350s)
+    n=64: acc_exata=0.993 (350s)
+    n=128: acc_exata=0.565 (351s)
+[360/480] hibrido/e2 k=2 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=1.000 (289s)
+    n=64: acc_exata=0.899 (289s)
+    n=128: acc_exata=0.235 (289s)
+[361/480] atencao/e0 k=3 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (244s)
+    n=64: acc_exata=1.000 (244s)
+    n=128: acc_exata=0.494 (244s)
+[362/480] atencao/e0 k=3 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.580 (161s)
+    n=64: acc_exata=0.101 (161s)
+    n=128: acc_exata=0.001 (161s)
+[363/480] atencao/e0 k=3 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.100 (274s)
+    n=64: acc_exata=0.052 (274s)
+    n=128: acc_exata=0.002 (275s)
+[364/480] atencao/e0 k=3 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.007 (170s)
+    n=64: acc_exata=0.001 (170s)
+    n=128: acc_exata=0.004 (170s)
+[365/480] mamba2/e0 k=3 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.916 (268s)
+    n=64: acc_exata=0.695 (268s)
+    n=128: acc_exata=0.244 (269s)
+[366/480] mamba2/e0 k=3 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.112 (182s)
+    n=64: acc_exata=0.000 (182s)
+    n=128: acc_exata=0.000 (182s)
+[367/480] mamba2/e0 k=3 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.913 (297s)
+    n=64: acc_exata=0.542 (297s)
+    n=128: acc_exata=0.254 (297s)
+[368/480] mamba2/e0 k=3 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.733 (191s)
+    n=64: acc_exata=0.083 (191s)
+    n=128: acc_exata=0.002 (192s)
+[369/480] mamba2/e1 k=3 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.983 (269s)
+    n=64: acc_exata=0.929 (270s)
+    n=128: acc_exata=0.493 (270s)
+[370/480] mamba2/e1 k=3 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.579 (184s)
+    n=64: acc_exata=0.135 (184s)
+    n=128: acc_exata=0.011 (184s)
+[371/480] mamba2/e1 k=3 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.996 (296s)
+    n=64: acc_exata=0.948 (296s)
+    n=128: acc_exata=0.410 (296s)
+[372/480] mamba2/e1 k=3 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.943 (191s)
+    n=64: acc_exata=0.249 (191s)
+    n=128: acc_exata=0.008 (191s)
+[373/480] mamba2/e2 k=3 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.996 (274s)
+    n=64: acc_exata=0.981 (274s)
+    n=128: acc_exata=0.540 (274s)
+[374/480] mamba2/e2 k=3 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.947 (185s)
+    n=64: acc_exata=0.645 (185s)
+    n=128: acc_exata=0.224 (185s)
+[375/480] mamba2/e2 k=3 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=1.000 (300s)
+    n=64: acc_exata=0.994 (300s)
+    n=128: acc_exata=0.687 (300s)
+[376/480] mamba2/e2 k=3 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.761 (192s)
+    n=64: acc_exata=0.089 (192s)
+    n=128: acc_exata=0.000 (192s)
+[377/480] gdn/e0 k=3 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (340s)
+    n=64: acc_exata=0.982 (340s)
+    n=128: acc_exata=0.430 (340s)
+[378/480] gdn/e0 k=3 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.958 (239s)
+    n=64: acc_exata=0.486 (239s)
+    n=128: acc_exata=0.047 (240s)
+[379/480] gdn/e0 k=3 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.838 (369s)
+    n=64: acc_exata=0.407 (369s)
+    n=128: acc_exata=0.028 (369s)
+[380/480] gdn/e0 k=3 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.724 (250s)
+    n=64: acc_exata=0.189 (251s)
+    n=128: acc_exata=0.004 (251s)
+[381/480] gdn/e1 k=3 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.991 (339s)
+    n=64: acc_exata=0.924 (339s)
+    n=128: acc_exata=0.466 (339s)
+[382/480] gdn/e1 k=3 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.957 (242s)
+    n=64: acc_exata=0.503 (242s)
+    n=128: acc_exata=0.043 (243s)
+[383/480] gdn/e1 k=3 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.997 (370s)
+    n=64: acc_exata=0.831 (370s)
+    n=128: acc_exata=0.038 (370s)
+[384/480] gdn/e1 k=3 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.869 (249s)
+    n=64: acc_exata=0.181 (249s)
+    n=128: acc_exata=0.008 (249s)
+[385/480] gdn/e2 k=3 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.980 (339s)
+    n=64: acc_exata=0.842 (339s)
+    n=128: acc_exata=0.164 (340s)
+[386/480] gdn/e2 k=3 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.691 (241s)
+    n=64: acc_exata=0.219 (241s)
+    n=128: acc_exata=0.027 (241s)
+[387/480] gdn/e2 k=3 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.949 (370s)
+    n=64: acc_exata=0.813 (370s)
+    n=128: acc_exata=0.355 (370s)
+[388/480] gdn/e2 k=3 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.996 (250s)
+    n=64: acc_exata=0.481 (250s)
+    n=128: acc_exata=0.123 (250s)
+[389/480] hibrido/e0 k=3 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (403s)
+    n=64: acc_exata=1.000 (403s)
+    n=128: acc_exata=0.690 (404s)
+[390/480] hibrido/e0 k=3 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.756 (276s)
+    n=64: acc_exata=0.315 (277s)
+    n=128: acc_exata=0.086 (277s)
+[391/480] hibrido/e0 k=3 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.814 (434s)
+    n=64: acc_exata=0.672 (434s)
+    n=128: acc_exata=0.300 (434s)
+[392/480] hibrido/e0 k=3 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.833 (282s)
+    n=64: acc_exata=0.273 (282s)
+    n=128: acc_exata=0.013 (282s)
+[393/480] hibrido/e1 k=3 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (403s)
+    n=64: acc_exata=1.000 (403s)
+    n=128: acc_exata=0.659 (403s)
+[394/480] hibrido/e1 k=3 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.980 (277s)
+    n=64: acc_exata=0.537 (277s)
+    n=128: acc_exata=0.134 (277s)
+[395/480] hibrido/e1 k=3 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (432s)
+    n=64: acc_exata=1.000 (432s)
+    n=128: acc_exata=0.961 (432s)
+[396/480] hibrido/e1 k=3 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.995 (284s)
+    n=64: acc_exata=0.431 (284s)
+    n=128: acc_exata=0.015 (284s)
+[397/480] hibrido/e2 k=3 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (401s)
+    n=64: acc_exata=0.978 (401s)
+    n=128: acc_exata=0.593 (401s)
+[398/480] hibrido/e2 k=3 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.949 (276s)
+    n=64: acc_exata=0.448 (276s)
+    n=128: acc_exata=0.041 (276s)
+[399/480] hibrido/e2 k=3 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.983 (431s)
+    n=64: acc_exata=0.978 (431s)
+    n=128: acc_exata=0.522 (431s)
+[400/480] hibrido/e2 k=3 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.937 (284s)
+    n=64: acc_exata=0.289 (284s)
+    n=128: acc_exata=0.021 (285s)
+[401/480] atencao/e0 k=4 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (300s)
+    n=64: acc_exata=1.000 (300s)
+    n=128: acc_exata=0.453 (300s)
+[402/480] atencao/e0 k=4 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.135 (161s)
+    n=64: acc_exata=0.000 (161s)
+    n=128: acc_exata=0.000 (162s)
+[403/480] atencao/e0 k=4 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.098 (330s)
+    n=64: acc_exata=0.050 (331s)
+    n=128: acc_exata=0.002 (331s)
+[404/480] atencao/e0 k=4 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.471 (168s)
+    n=64: acc_exata=0.108 (168s)
+    n=128: acc_exata=0.004 (169s)
+[405/480] mamba2/e0 k=4 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.427 (321s)
+    n=64: acc_exata=0.108 (321s)
+    n=128: acc_exata=0.010 (321s)
+[406/480] mamba2/e0 k=4 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.334 (184s)
+    n=64: acc_exata=0.033 (184s)
+    n=128: acc_exata=0.002 (184s)
+[407/480] mamba2/e0 k=4 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.766 (345s)
+    n=64: acc_exata=0.468 (345s)
+    n=128: acc_exata=0.108 (346s)
+[408/480] mamba2/e0 k=4 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.439 (189s)
+    n=64: acc_exata=0.020 (189s)
+    n=128: acc_exata=0.000 (189s)
+[409/480] mamba2/e1 k=4 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.719 (319s)
+    n=64: acc_exata=0.352 (319s)
+    n=128: acc_exata=0.061 (319s)
+[410/480] mamba2/e1 k=4 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.637 (178s)
+    n=64: acc_exata=0.178 (178s)
+    n=128: acc_exata=0.014 (178s)
+[411/480] mamba2/e1 k=4 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.797 (346s)
+    n=64: acc_exata=0.570 (347s)
+    n=128: acc_exata=0.169 (347s)
+[412/480] mamba2/e1 k=4 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.865 (190s)
+    n=64: acc_exata=0.238 (190s)
+    n=128: acc_exata=0.006 (190s)
+[413/480] mamba2/e2 k=4 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.826 (326s)
+    n=64: acc_exata=0.573 (326s)
+    n=128: acc_exata=0.176 (326s)
+[414/480] mamba2/e2 k=4 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.748 (185s)
+    n=64: acc_exata=0.286 (185s)
+    n=128: acc_exata=0.027 (185s)
+[415/480] mamba2/e2 k=4 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.996 (352s)
+    n=64: acc_exata=0.937 (352s)
+    n=128: acc_exata=0.426 (352s)
+[416/480] mamba2/e2 k=4 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.814 (189s)
+    n=64: acc_exata=0.190 (189s)
+    n=128: acc_exata=0.005 (189s)
+[417/480] gdn/e0 k=4 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.941 (405s)
+    n=64: acc_exata=0.496 (405s)
+    n=128: acc_exata=0.217 (406s)
+[418/480] gdn/e0 k=4 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.523 (241s)
+    n=64: acc_exata=0.248 (241s)
+    n=128: acc_exata=0.106 (241s)
+[419/480] gdn/e0 k=4 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.807 (438s)
+    n=64: acc_exata=0.391 (438s)
+    n=128: acc_exata=0.008 (438s)
+[420/480] gdn/e0 k=4 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.569 (248s)
+    n=64: acc_exata=0.087 (248s)
+    n=128: acc_exata=0.011 (248s)
+[421/480] gdn/e1 k=4 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.994 (405s)
+    n=64: acc_exata=0.953 (405s)
+    n=128: acc_exata=0.360 (405s)
+[422/480] gdn/e1 k=4 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.508 (241s)
+    n=64: acc_exata=0.095 (241s)
+    n=128: acc_exata=0.004 (242s)
+[423/480] gdn/e1 k=4 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.871 (436s)
+    n=64: acc_exata=0.578 (436s)
+    n=128: acc_exata=0.043 (436s)
+[424/480] gdn/e1 k=4 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.172 (247s)
+    n=64: acc_exata=0.007 (247s)
+    n=128: acc_exata=0.000 (247s)
+[425/480] gdn/e2 k=4 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.996 (405s)
+    n=64: acc_exata=0.980 (405s)
+    n=128: acc_exata=0.452 (405s)
+[426/480] gdn/e2 k=4 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.688 (242s)
+    n=64: acc_exata=0.269 (242s)
+    n=128: acc_exata=0.096 (242s)
+[427/480] gdn/e2 k=4 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.972 (436s)
+    n=64: acc_exata=0.869 (436s)
+    n=128: acc_exata=0.354 (436s)
+[428/480] gdn/e2 k=4 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.796 (247s)
+    n=64: acc_exata=0.280 (247s)
+    n=128: acc_exata=0.028 (247s)
+[429/480] hibrido/e0 k=4 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (487s)
+    n=64: acc_exata=1.000 (487s)
+    n=128: acc_exata=0.720 (488s)
+[430/480] hibrido/e0 k=4 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.481 (271s)
+    n=64: acc_exata=0.173 (271s)
+    n=128: acc_exata=0.033 (271s)
+[431/480] hibrido/e0 k=4 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (517s)
+    n=64: acc_exata=0.999 (518s)
+    n=128: acc_exata=0.684 (518s)
+[432/480] hibrido/e0 k=4 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.886 (283s)
+    n=64: acc_exata=0.423 (283s)
+    n=128: acc_exata=0.074 (283s)
+[433/480] hibrido/e1 k=4 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.969 (485s)
+    n=64: acc_exata=0.762 (485s)
+    n=128: acc_exata=0.173 (485s)
+[434/480] hibrido/e1 k=4 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.740 (275s)
+    n=64: acc_exata=0.115 (275s)
+    n=128: acc_exata=0.004 (275s)
+[435/480] hibrido/e1 k=4 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.993 (516s)
+    n=64: acc_exata=0.984 (516s)
+    n=128: acc_exata=0.617 (517s)
+[436/480] hibrido/e1 k=4 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.701 (282s)
+    n=64: acc_exata=0.132 (282s)
+    n=128: acc_exata=0.022 (282s)
+[437/480] hibrido/e2 k=4 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (482s)
+    n=64: acc_exata=0.998 (482s)
+    n=128: acc_exata=0.308 (483s)
+[438/480] hibrido/e2 k=4 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.619 (276s)
+    n=64: acc_exata=0.034 (276s)
+    n=128: acc_exata=0.001 (276s)
+[439/480] hibrido/e2 k=4 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (516s)
+    n=64: acc_exata=1.000 (516s)
+    n=128: acc_exata=0.896 (517s)
+[440/480] hibrido/e2 k=4 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.773 (279s)
+    n=64: acc_exata=0.249 (279s)
+    n=128: acc_exata=0.062 (279s)
+[441/480] atencao/e0 k=6 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.999 (431s)
+    n=64: acc_exata=0.999 (432s)
+    n=128: acc_exata=0.410 (432s)
+[442/480] atencao/e0 k=6 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.001 (161s)
+    n=64: acc_exata=0.000 (161s)
+    n=128: acc_exata=0.000 (161s)
+[443/480] atencao/e0 k=6 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.099 (462s)
+    n=64: acc_exata=0.051 (462s)
+    n=128: acc_exata=0.002 (462s)
+[444/480] atencao/e0 k=6 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.018 (166s)
+    n=64: acc_exata=0.002 (166s)
+    n=128: acc_exata=0.001 (166s)
+[445/480] mamba2/e0 k=6 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.295 (446s)
+    n=64: acc_exata=0.061 (446s)
+    n=128: acc_exata=0.004 (447s)
+[446/480] mamba2/e0 k=6 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.139 (191s)
+    n=64: acc_exata=0.006 (191s)
+    n=128: acc_exata=0.001 (191s)
+[447/480] mamba2/e0 k=6 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.103 (471s)
+    n=64: acc_exata=0.046 (471s)
+    n=128: acc_exata=0.005 (471s)
+[448/480] mamba2/e0 k=6 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.010 (192s)
+    n=64: acc_exata=0.000 (192s)
+    n=128: acc_exata=0.000 (192s)
+[449/480] mamba2/e1 k=6 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.801 (444s)
+    n=64: acc_exata=0.464 (444s)
+    n=128: acc_exata=0.089 (444s)
+[450/480] mamba2/e1 k=6 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.061 (190s)
+    n=64: acc_exata=0.001 (190s)
+    n=128: acc_exata=0.000 (190s)
+[451/480] mamba2/e1 k=6 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.899 (471s)
+    n=64: acc_exata=0.617 (471s)
+    n=128: acc_exata=0.191 (471s)
+[452/480] mamba2/e1 k=6 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.236 (194s)
+    n=64: acc_exata=0.001 (194s)
+    n=128: acc_exata=0.000 (195s)
+[453/480] mamba2/e2 k=6 ctrl=False conteudo s=2 lr=0.003
+    n=32: acc_exata=0.488 (454s)
+    n=64: acc_exata=0.155 (454s)
+    n=128: acc_exata=0.006 (454s)
+[454/480] mamba2/e2 k=6 ctrl=False tokens s=2 lr=0.003
+    n=32: acc_exata=0.214 (189s)
+    n=64: acc_exata=0.002 (189s)
+    n=128: acc_exata=0.000 (190s)
+[455/480] mamba2/e2 k=6 ctrl=True conteudo s=2 lr=0.003
+    n=32: acc_exata=0.519 (480s)
+    n=64: acc_exata=0.208 (480s)
+    n=128: acc_exata=0.040 (481s)
+[456/480] mamba2/e2 k=6 ctrl=True tokens s=2 lr=0.003
+    n=32: acc_exata=0.445 (194s)
+    n=64: acc_exata=0.015 (194s)
+    n=128: acc_exata=0.000 (194s)
+[457/480] gdn/e0 k=6 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.694 (559s)
+    n=64: acc_exata=0.414 (559s)
+    n=128: acc_exata=0.023 (560s)
+[458/480] gdn/e0 k=6 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.262 (242s)
+    n=64: acc_exata=0.029 (242s)
+    n=128: acc_exata=0.001 (243s)
+[459/480] gdn/e0 k=6 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.069 (590s)
+    n=64: acc_exata=0.025 (590s)
+    n=128: acc_exata=0.001 (590s)
+[460/480] gdn/e0 k=6 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.024 (245s)
+    n=64: acc_exata=0.001 (245s)
+    n=128: acc_exata=0.000 (245s)
+[461/480] gdn/e1 k=6 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.987 (558s)
+    n=64: acc_exata=0.907 (558s)
+    n=128: acc_exata=0.458 (558s)
+[462/480] gdn/e1 k=6 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.280 (243s)
+    n=64: acc_exata=0.021 (243s)
+    n=128: acc_exata=0.001 (243s)
+[463/480] gdn/e1 k=6 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.655 (588s)
+    n=64: acc_exata=0.360 (588s)
+    n=128: acc_exata=0.026 (588s)
+[464/480] gdn/e1 k=6 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.008 (241s)
+    n=64: acc_exata=0.001 (241s)
+    n=128: acc_exata=0.000 (241s)
+[465/480] gdn/e2 k=6 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.951 (557s)
+    n=64: acc_exata=0.713 (557s)
+    n=128: acc_exata=0.340 (557s)
+[466/480] gdn/e2 k=6 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.440 (242s)
+    n=64: acc_exata=0.056 (242s)
+    n=128: acc_exata=0.006 (242s)
+[467/480] gdn/e2 k=6 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.108 (586s)
+    n=64: acc_exata=0.058 (586s)
+    n=128: acc_exata=0.020 (586s)
+[468/480] gdn/e2 k=6 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.793 (245s)
+    n=64: acc_exata=0.216 (245s)
+    n=128: acc_exata=0.009 (245s)
+[469/480] hibrido/e0 k=6 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (682s)
+    n=64: acc_exata=1.000 (682s)
+    n=128: acc_exata=0.635 (682s)
+[470/480] hibrido/e0 k=6 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.168 (277s)
+    n=64: acc_exata=0.042 (277s)
+    n=128: acc_exata=0.024 (278s)
+[471/480] hibrido/e0 k=6 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.000 (712s)
+    n=64: acc_exata=0.000 (712s)
+    n=128: acc_exata=0.000 (713s)
+[472/480] hibrido/e0 k=6 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.001 (282s)
+    n=64: acc_exata=0.000 (282s)
+    n=128: acc_exata=0.000 (282s)
+[473/480] hibrido/e1 k=6 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=0.995 (680s)
+    n=64: acc_exata=0.983 (680s)
+    n=128: acc_exata=0.195 (681s)
+[474/480] hibrido/e1 k=6 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.326 (277s)
+    n=64: acc_exata=0.018 (277s)
+    n=128: acc_exata=0.002 (278s)
+[475/480] hibrido/e1 k=6 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.926 (711s)
+    n=64: acc_exata=0.845 (711s)
+    n=128: acc_exata=0.226 (712s)
+[476/480] hibrido/e1 k=6 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.413 (283s)
+    n=64: acc_exata=0.007 (283s)
+    n=128: acc_exata=0.000 (283s)
+[477/480] hibrido/e2 k=6 ctrl=False conteudo s=2 lr=0.001
+    n=32: acc_exata=1.000 (680s)
+    n=64: acc_exata=1.000 (681s)
+    n=128: acc_exata=0.679 (681s)
+[478/480] hibrido/e2 k=6 ctrl=False tokens s=2 lr=0.001
+    n=32: acc_exata=0.664 (277s)
+    n=64: acc_exata=0.170 (277s)
+    n=128: acc_exata=0.039 (278s)
+[479/480] hibrido/e2 k=6 ctrl=True conteudo s=2 lr=0.001
+    n=32: acc_exata=0.105 (710s)
+    n=64: acc_exata=0.041 (710s)
+    n=128: acc_exata=0.000 (711s)
+[480/480] hibrido/e2 k=6 ctrl=True tokens s=2 lr=0.001
+    n=32: acc_exata=0.668 (283s)
+    n=64: acc_exata=0.074 (283s)
+    n=128: acc_exata=0.009 (283s)
+=== grade terminou: sex 27 nov 2026 16:51:09 -03 ===

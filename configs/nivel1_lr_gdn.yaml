@@ -1,0 +1,42 @@
+# Complemento da calibração: estados intermediários da GDN (3072, 4096, 4096 com expand_v 0,5).
+base:
+  W: 4096
+  d_model: 128
+  n_camadas: 3
+  batch: 128
+  passos: 20000
+  n_pares_treino:
+  - 4
+  - 8
+  - 16
+  - 32
+  - 64
+  n_pares_eval:
+  - 16
+  - 64
+  lotes_eval: 8
+  batch_eval: 64
+  n_distratores: 64
+  log_cada: 1000
+  backend: fla
+arquiteturas:
+- arq: gdn
+  lr:
+  - 0.001
+  estados:
+  - num_heads: 3
+    head_dim: 32
+    expand_v: 1
+  - num_heads: 4
+    head_dim: 32
+    expand_v: 1
+  - num_heads: 2
+    head_dim: 64
+    expand_v: 0.5
+k:
+- 1
+regimes:
+- conteudo
+controle: false
+sementes:
+- 0

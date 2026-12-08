@@ -1,0 +1,215 @@
+\begin{thebibliography}{28}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[al~Farib et~al.(2026)al~Farib, Meem, Islam, Arefin, and
+  Anik]{farib2026bangla}
+Sahil al~Farib, Momota~Ahsana Meem, Sheikh~Redwanul Islam, Khan Md.~Shams
+  Arefin, and Azizur~Rahman Anik.
+\newblock State tracking vs. attention in a morphologically rich low-resource
+  language: A controlled {Bangla} case study with {Mamba-3}.
+\newblock In \emph{Proceedings of the 6th Workshop on Multilingual
+  Representation Learning (MRL 2026)}, pages 280--288. Association for
+  Computational Linguistics, 2026.
+
+\bibitem[Ali et~al.(2023)Ali, Fromm, Thellmann, Rutmann, L{\"u}bbering,
+  Leveling, Klug, Ebert, Doll, Buschhoff, Jain, Weber, Jurkschat, Abdelwahab,
+  John, Ortiz~Suarez, Ostendorff, Weinbach, Sifa, Kesselheim, and
+  Flores-Herr]{ali2023tokenizer}
+Mehdi Ali, Michael Fromm, Klaudia Thellmann, Richard Rutmann, Max
+  L{\"u}bbering, Johannes Leveling, Katrin Klug, Jan Ebert, Niclas Doll,
+  Jasper~Schulze Buschhoff, Charvi Jain, Alexander~Arno Weber, Lena Jurkschat,
+  Hammam Abdelwahab, Chelsea John, Pedro Ortiz~Suarez, Malte Ostendorff, Samuel
+  Weinbach, Rafet Sifa, Stefan Kesselheim, and Nicolas Flores-Herr.
+\newblock Tokenizer choice for {LLM} training: Negligible or crucial?
+\newblock \emph{arXiv preprint arXiv:2310.08754}, 2023.
+
+\bibitem[Alt{\i}nta{\c{s}} et~al.(2025)Alt{\i}nta{\c{s}}, Ehghaghi, Lester,
+  Liu, Zhao, Ciccone, and Raffel]{altintas2025toksuite}
+G{\"u}l~Sena Alt{\i}nta{\c{s}}, Malikeh Ehghaghi, Brian Lester, Fengyuan Liu,
+  Wanru Zhao, Marco Ciccone, and Colin Raffel.
+\newblock {TokSuite}: Measuring the impact of tokenizer choice on language
+  model behavior.
+\newblock \emph{arXiv preprint arXiv:2512.20757}, 2025.
+
+\bibitem[Arora et~al.(2023)Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou,
+  Rudra, and R{\'e}]{arora2023zoology}
+Simran Arora, Sabri Eyuboglu, Aman Timalsina, Isys Johnson, Michael Poli, James
+  Zou, Atri Rudra, and Christopher R{\'e}.
+\newblock Zoology: Measuring and improving recall in efficient language models.
+\newblock \emph{arXiv preprint arXiv:2312.04927}, 2023.
+
+\bibitem[Arora et~al.(2024)Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zinsley,
+  Zou, Rudra, and R{\'e}]{arora2024based}
+Simran Arora, Sabri Eyuboglu, Michael Zhang, Aman Timalsina, Silas Alberti,
+  Dylan Zinsley, James Zou, Atri Rudra, and Christopher R{\'e}.
+\newblock Simple linear attention language models balance the recall-throughput
+  tradeoff.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning (ICML)}, 2024.
+\newblock arXiv:2402.18668.
+
+\bibitem[Bandarkar et~al.(2026)Bandarkar, Hu, Yang, Fayyaz, and
+  Peng]{bandarkar2026multilinguality}
+Lucas Bandarkar, Junlin Hu, Chenyuan Yang, Mohsen Fayyaz, and Nanyun Peng.
+\newblock Multilinguality in hybrid attention {LLM}s.
+\newblock \emph{arXiv preprint arXiv:2609.35378}, 2026.
+
+\bibitem[Biderman et~al.(2023)Biderman, Schoelkopf, Anthony, Bradley, O'Brien,
+  Hallahan, Khan, Purohit, Prashanth, Raff, Skowron, Sutawika, and van~der
+  Wal]{biderman2023pythia}
+Stella Biderman, Hailey Schoelkopf, Quentin Anthony, Herbie Bradley, Kyle
+  O'Brien, Eric Hallahan, Mohammad~Aflah Khan, Shivanshu Purohit, USVSN~Sai
+  Prashanth, Edward Raff, Aviya Skowron, Lintang Sutawika, and Oskar van~der
+  Wal.
+\newblock Pythia: A suite for analyzing large language models across training
+  and scaling.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning (ICML)}, 2023.
+
+\bibitem[Camara(2026)]{camara2026inherited}
+Paulo Camara.
+\newblock Inherited weights: Measuring the tokenization premium and the
+  sovereignty cost of language models for the global south.
+\newblock \emph{arXiv preprint arXiv:2611.13441}, 2026.
+
+\bibitem[Corr{\^e}a et~al.(2024)Corr{\^e}a, Sen, Falk, and
+  Fatimah]{correa2024tucano}
+Nicholas~Kluge Corr{\^e}a, Aniket Sen, Sophia Falk, and Shiza Fatimah.
+\newblock Tucano: Advancing neural text generation for {Portuguese}.
+\newblock \emph{arXiv preprint arXiv:2411.07854}, 2024.
+
+\bibitem[Corr{\^e}a et~al.(2026)Corr{\^e}a, Sen, Fatimah, Falk, Landgraf,
+  Kastner, and Flek]{correa2026tucano2}
+Nicholas~Kluge Corr{\^e}a, Aniket Sen, Shiza Fatimah, Sophia Falk, Lennard
+  Landgraf, Julia Kastner, and Lucie Flek.
+\newblock Tucano 2 cool: Better open source {LLM}s for {Portuguese}.
+\newblock \emph{arXiv preprint arXiv:2603.03543}, 2026.
+
+\bibitem[Dao and Gu(2024)]{dao2024mamba2}
+Tri Dao and Albert Gu.
+\newblock Transformers are {SSM}s: Generalized models and efficient algorithms
+  through structured state space duality.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning (ICML)}, 2024.
+
+\bibitem[Ghriss and Chakraborty(2026)]{ghriss2026kernelized}
+Ayoub Ghriss and Sourav Chakraborty.
+\newblock Kernelized linear attention: Breaking the capacity wall with
+  symmetric cones.
+\newblock \emph{arXiv preprint arXiv:2607.17419}, 2026.
+
+\bibitem[Gu and Dao(2023)]{gu2023mamba}
+Albert Gu and Tri Dao.
+\newblock Mamba: Linear-time sequence modeling with selective state spaces.
+\newblock \emph{arXiv preprint arXiv:2312.00752}, 2023.
+
+\bibitem[Henry et~al.(2020)Henry, Dachapally, Pawar, and Chen]{henry2020qknorm}
+Alex Henry, Prudhvi~Raj Dachapally, Shubham Pawar, and Yuxuan Chen.
+\newblock Query-key normalization for transformers.
+\newblock \emph{Findings of the Association for Computational Linguistics:
+  EMNLP 2020}, 2020.
+
+\bibitem[Holm(1979)]{holm1979}
+Sture Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+
+\bibitem[Jelassi et~al.(2024)Jelassi, Brandfonbrener, Kakade, and
+  Malach]{jelassi2024repeat}
+Samy Jelassi, David Brandfonbrener, Sham~M. Kakade, and Eran Malach.
+\newblock Repeat after me: Transformers are better than state space models at
+  copying.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning (ICML)}, 2024.
+\newblock arXiv:2402.01032.
+
+\bibitem[Koren et~al.(2026)Koren, Ben-Kish, Giryes, Wolf, and
+  Zimerman]{koren2026recall}
+Yuval Koren, Assaf Ben-Kish, Raja Giryes, Lior Wolf, and Itamar Zimerman.
+\newblock On the recall scaling laws in {Mamba}: A theoretical and mechanistic
+  study via hashing.
+\newblock \emph{arXiv preprint arXiv:2609.07681}, 2026.
+
+\bibitem[Kudo and Richardson(2018)]{kudo2018sentencepiece}
+Taku Kudo and John Richardson.
+\newblock {SentencePiece}: A simple and language independent subword tokenizer
+  and detokenizer for neural text processing.
+\newblock In \emph{Proceedings of the 2018 Conference on Empirical Methods in
+  Natural Language Processing: System Demonstrations}, pages 66--71, 2018.
+
+\bibitem[Lahoti et~al.(2026)Lahoti, Li, Chen, Wang, Bick, Kolter, Dao, and
+  Gu]{lahoti2026mamba3}
+Aakash Lahoti, Kevin~Y. Li, Berlin Chen, Caitlin Wang, Aviv Bick, J.~Zico
+  Kolter, Tri Dao, and Albert Gu.
+\newblock Mamba-3: Improved sequence modeling using state space principles.
+\newblock \emph{arXiv preprint arXiv:2603.15569}, 2026.
+
+\bibitem[Oh and Schuler(2024)]{oh2024granularity}
+Byung-Doh Oh and William Schuler.
+\newblock The impact of token granularity on the predictive power of language
+  model surprisal.
+\newblock \emph{arXiv preprint arXiv:2412.11940}, 2024.
+
+\bibitem[Petrov et~al.(2023)Petrov, La~Malfa, Torr, and
+  Bibi]{petrov2023unfairness}
+Aleksandar Petrov, Emanuele La~Malfa, Philip H.~S. Torr, and Adel Bibi.
+\newblock Language model tokenizers introduce unfairness between languages.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2023.
+\newblock arXiv:2305.15425.
+
+\bibitem[Rochau(2026)]{rochau2026diagonal}
+Dennis Rochau.
+\newblock Diagonal equivalence in state space models: Characterization,
+  retrieval rank, and selective extensions.
+\newblock \emph{arXiv preprint arXiv:2611.03101}, 2026.
+
+\bibitem[Waleffe et~al.(2024)Waleffe, Byeon, Riach, Norick, Korthikanti, Dao,
+  Gu, Hatamizadeh, Singh, Narayanan, Kulshreshtha, Singh, Casper, Kautz,
+  Shoeybi, and Catanzaro]{waleffe2024empirical}
+Roger Waleffe, Wonmin Byeon, Duncan Riach, Brandon Norick, Vijay Korthikanti,
+  Tri Dao, Albert Gu, Ali Hatamizadeh, Sudhakar Singh, Deepak Narayanan, Garvit
+  Kulshreshtha, Vartika Singh, Jared Casper, Jan Kautz, Mohammad Shoeybi, and
+  Bryan Catanzaro.
+\newblock An empirical study of {Mamba}-based language models.
+\newblock \emph{arXiv preprint arXiv:2406.07887}, 2024.
+
+\bibitem[Wang et~al.(2024)Wang, Gangavarapu, Yan, and Rush]{wang2024mambabyte}
+Junxiong Wang, Tushaar Gangavarapu, Jing~Nathan Yan, and Alexander~M. Rush.
+\newblock {MambaByte}: Token-free selective state space model.
+\newblock \emph{arXiv preprint arXiv:2401.13660}, 2024.
+
+\bibitem[Wang et~al.(2025)Wang, Cai, Wang, Zhu, Srivastava, Wang, and
+  Li]{wang2025recency}
+Peihao Wang, Ruisi Cai, Yuehao Wang, Jiajun Zhu, Pragya Srivastava, Zhangyang
+  Wang, and Pan Li.
+\newblock Understanding and mitigating bottlenecks of state space models
+  through the lens of recency and over-smoothing.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2025.
+\newblock arXiv:2501.00658.
+
+\bibitem[Yang and Zhang(2024)]{fla}
+Songlin Yang and Yu~Zhang.
+\newblock {FLA}: A {Triton}-based library for hardware-efficient
+  implementations of linear attention mechanism.
+\newblock \url{https://github.com/fla-org/flash-linear-attention}, 2024.
+
+\bibitem[Yang et~al.(2025)Yang, Kautz, and Hatamizadeh]{yang2025gdn}
+Songlin Yang, Jan Kautz, and Ali Hatamizadeh.
+\newblock Gated delta networks: Improving {Mamba2} with delta rule.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2025.
+\newblock arXiv:2412.06464.
+
+\bibitem[Yarden et~al.(2026)Yarden, Ben-Artzy, and Schwartz]{yarden2026beyond}
+Nir Yarden, Amit Ben-Artzy, and Roy Schwartz.
+\newblock Beyond state capacity: Why retrieval breaks in {Mamba}.
+\newblock \emph{arXiv preprint arXiv:2610.19709}, 2026.
+
+\end{thebibliography}

@@ -1,0 +1,475 @@
+% Compile com: latexmk -pdf main.tex
+% Figuras, tabelas e numeros.tex são gerados por scripts/artigo.py a partir de resultados/.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{float}
+\captionsetup{font=small,labelfont=bf}
+\graphicspath{{figuras/}}
+\renewcommand{\topfraction}{0.85}\renewcommand{\textfraction}{0.1}\renewcommand{\floatpagefraction}{0.75}
+\input{numeros}
+
+\title{Does Token Fertility Cost Fixed-State Models More Recall?\\
+A Controlled Synthetic Study with a Null Pre-registered Result}
+\author{Diego Sanches Nere dos Santos\thanks{Department of Computing and Systems, Federal University of Ouro Preto (UFOP), Jo\~ao Monlevade, MG, Brazil.}
+\and Luiz Carlos Bambirra Torres\thanks{Department of Computing, Federal University of Ouro Preto (UFOP), Ouro Preto, MG, Brazil.}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Languages such as Portuguese pay a tokenization premium: the same text becomes more tokens than in
+English. Recurrent and state-space language models store the past in a fixed-size state, so it is
+plausible that spending more tokens on the same content hurts their in-context recall more than it
+hurts attention. We test this with content held fixed. In a multi-query associative recall task, each
+12-bit word is written as $k\in\{1,2,3,4,6\}$ tokens from the smallest alphabet that encodes it
+exactly, and we train attention, Mamba-2, Gated DeltaNet and a 3:1 Gated DeltaNet/attention hybrid
+from scratch at three state sizes and three seeds (\NExecucoes{} runs). Our pre-registered criterion,
+a linear slope of accuracy in $k$ that is steeper for a recurrent model than for attention, is
+\emph{not} met by any architecture. The data nonetheless show a clear non-linear pattern that the
+linear criterion misses: pure recurrent models are flat or improve from $k=1$ to $k=3$ and then drop
+sharply (Mamba-2 with the largest state falls from \accMambaGrandekTres{} at $k=3$ to
+\accMambaGrandekSeis{} at $k=6$), while attention and the hybrid stay near ceiling. For Mamba-2, a
+control that inserts random distractor tokens to match sequence length without requiring
+multi-token composition degrades much less, pointing to key composition rather than step distance as
+the mechanism. A check on pretrained Mamba and Pythia models (same data and tokenizer) finds
+no consistent sign of the effect. Since subword tokenizers for Portuguese have fertilities of
+1.4--2.0 tokens per word, where we observe no cost, our results suggest that fertility is not an
+extra recall cost for fixed-state models in the subword regime, but may become one near
+character or byte level. We report all runs, deviations from the pre-registration, and
+the failure modes of the design.
+\end{abstract}
+
+\section{Introduction}
+
+Hybrid and recurrent architectures are now part of the strongest open language models, which mix
+linear-attention or state-space layers with a few attention layers~\citep{bandarkar2026multilinguality}.
+Their known weak spot is in-context recall and copying: a model that summarizes the past in a fixed
+state cannot store more than the state holds~\citep{arora2023zoology,arora2024based,jelassi2024repeat,waleffe2024empirical}.
+
+Tokenization makes this question language-dependent. The same text costs more tokens in many
+languages than in English~\citep{petrov2023unfairness}; for Brazilian Portuguese, the premium
+ranges from 1.15 to 1.67 across common tokenizers, and drops below 1 with a tokenizer built for
+Portuguese~\citep{camara2026inherited}. For a Transformer, extra tokens cost compute and memory but
+everything remains addressable in the cache. For a fixed-state model, it is not obvious what happens.
+The capacity bounds of \citet{arora2024based} and \citet{jelassi2024repeat} are stated in bits, and
+the number of bits in a word does not change with how many tokens it is split into. If fertility
+matters for recall, it must act through something other than raw capacity: more recurrence steps
+between writing and reading, or the need to compose a key from several tokens before deciding what
+to store~\citep{wang2025recency,yarden2026beyond}.
+
+The closest study compares released hybrid and non-hybrid models across languages, but the pairs
+are not controlled and the authors do not relate recall to fertility~\citep{bandarkar2026multilinguality}.
+We ask the controlled version of the question:
+
+\begin{quote}
+With content held fixed, does accuracy in in-context recall drop faster with the number of tokens
+per unit of content ($k$) in fixed-state models than in attention, and if so, why?
+\end{quote}
+
+We answer it with two cheap experiments: a check on pretrained Mamba and Pythia models that share
+training data and tokenizer, and a synthetic recall experiment in which we train small models from
+scratch with content per word held fixed. We fixed hypotheses, metrics and a decision rule before
+running the synthetic experiment. The rule said whether its result justified the expensive next step,
+pre-training Portuguese language models with tokenizers of different fertility. It did not, so we did
+not run that step. Our contributions are:
+
+\begin{itemize}
+\item A synthetic recall task in which content per word is exactly $\log_2 W$ bits for every $k$ and
+no single token identifies a word, plus a length-matched distractor control that separates step
+distance from key composition (Section~\ref{sec:task}).
+\item A null result under the pre-registered linear criterion, with \NExecucoes{} training runs and
+all failures reported (Section~\ref{sec:prereg}).
+\item An exploratory finding of a sharp drop for Mamba-2 and Gated DeltaNet between $k=3$ and $k=6$,
+absent in attention and in a 3:1 hybrid, and evidence that for Mamba-2 it is driven by composition
+rather than distance (Sections~\ref{sec:explor}--\ref{sec:mech}).
+\item A list of design pitfalls we hit, which we think are useful to anyone running similar
+controlled comparisons (Section~\ref{sec:pitfalls}).
+\end{itemize}
+
+\section{Background and related work}
+
+\paragraph{Fixed-state sequence models.}
+Mamba~\citep{gu2023mamba} and Mamba-2~\citep{dao2024mamba2} are selective state-space models
+whose decay depends on the input. Gated DeltaNet~\citep{yang2025gdn} is a linear-attention model
+with a gated delta rule that overwrites the value associated with a key before writing a new one,
+and is reported to be stronger than Mamba-2 on associative recall. Hybrids interleave such layers
+with a few full-attention layers. Mamba-3~\citep{lahoti2026mamba3} was not included here.
+
+\paragraph{Associative recall and its limits.}
+Zoology~\citep{arora2023zoology} introduced multi-query associative recall (MQAR) and showed that it
+explains much of the perplexity gap between gated convolutions and attention. The recall of a
+causal model is bounded by its recurrent state size~\citep{arora2024based}, and fixed-state models
+cannot copy strings with more bits than the state holds~\citep{jelassi2024repeat}. Beyond capacity,
+SSMs show a recency bias from exponential decay~\citep{wang2025recency}; Mamba-2 retrieval can fail
+even below capacity because the signal about what to store appears only in deep
+layers~\citep{yarden2026beyond}; and Mamba's state must grow linearly with the number of facts and
+logarithmically with vocabulary for reliable recall~\citep{koren2026recall}. These analyses use
+single-token keys and values. \citet{rochau2026diagonal} studies recall with multi-token keys and
+values in Mamba variants but does not report accuracy as a function of key length or compare with
+attention. Recall in a Gated DeltaNet model also depends strongly on what the needle
+is~\citep{ghriss2026kernelized}, which varies entropy rather than fertility.
+
+\paragraph{Tokenization and fertility.}
+Fertility is the mean number of tokens per word~\citep{ali2023tokenizer}. Vocabulary sweeps with
+otherwise identical models exist for Transformers~\citep{altintas2025toksuite} and for Mamba-2 in a
+psycholinguistic setting~\citep{oh2024granularity}, and byte-level Mamba is competitive in
+perplexity~\citep{wang2024mambabyte}; none of these measure recall against an attention baseline.
+A controlled Bangla study trains Transformer, Mamba-3 and hybrid models from scratch but measures
+agreement and perplexity rather than recall~\citep{farib2026bangla}; its observation that
+small-model SSM comparisons with two seeds can fail to replicate motivated our use of
+several seeds and a restart rule.
+
+\section{Hypotheses and pre-registered criteria}
+\label{sec:hyp}
+
+We considered three competing hypotheses.
+\textbf{H0 (capacity only):} recall is limited by state size in bits, which does not change with $k$,
+so there is no architecture~$\times$~$k$ interaction.
+\textbf{H1 (step distance):} each extra token adds decay and interference, so accuracy drops with the
+number of recurrence steps, whether or not those steps carry content.
+\textbf{H2 (composition):} the model must assemble $k$ tokens into a key before deciding what to
+store, so accuracy drops with $k$ even when the number of steps is matched by meaningless tokens.
+
+The criteria fixed before the synthetic experiment were:
+(i)~unit of analysis: the slope of exact-match accuracy against $k$, per architecture, state size and
+seed;
+(ii)~primary test: a mixed-effects logistic model with an architecture~$\times$~$k$ interaction
+(attention as reference), effect present if the 95\% interval of the interaction excludes zero with at
+least three seeds; descriptive reading: the slope difference (recurrent minus attention) with a
+bootstrap over seeds and Holm correction~\citep{holm1979};
+(iii)~relevance: a slope difference of at least 0.05 (five percentage points per unit of $k$);
+(iv)~proceed to pre-training language models with tokenizers of different fertility only if the
+effect is present and relevant in at least two recurrent architectures;
+(v)~state sizes calibrated so that all architectures start at 85--95\% accuracy at $k=1$, to avoid
+attention having a zero slope by construction.
+Section~\ref{sec:deviations} lists where we departed from this plan.
+
+\section{Methods}
+
+\subsection{Pretrained models}
+Mamba~\citep{gu2023mamba} and Pythia~\citep{biderman2023pythia} were trained on the same data (the
+Pile, 300B tokens) with the same GPT-NeoX tokenizer, which gives five matched pairs from 130M/160M to
+2.8B. We built a phone-book prompt in English with single-token keys and values that encode an integer
+in $[0, 4096)$ as $k\in\{1,2,3\}$ single-token words from disjoint alphabets of $4096$, $64$ and
+$16$ words, so that content is fixed and only the number of tokens per value changes. We used 200
+prompts per cell with 8, 16, 32 and 64 pairs, fp32 inference (Pythia in bf16 dropped from 60\% to
+0\% at $k=1$ in a pilot), and exact match of all $k$ value tokens under teacher forcing, which is
+equivalent to greedy decoding. Slopes are compared with a paired bootstrap over prompts.
+
+\subsection{Synthetic recall with fixed content}
+\label{sec:task}
+
+\paragraph{Task.}
+We follow MQAR~\citep{arora2023zoology}. Each sequence has $n$ key--value pairs followed by $n$
+queries that repeat the keys in random order and are trained to predict the values. Keys and values
+are words from a vocabulary of $W=4096=2^{12}$ items. In the \emph{real} condition, a word is written
+as its $k$ digits in base $A$, with $A^k=W$: $k=1,2,3,4,6$ give alphabets of $A=4096,64,16,8,4$
+tokens. Every code is used, so no single token identifies a word (for $k>1$), each word always
+carries 12 bits, and the model must combine $k$ tokens. Keys, values and distractors use disjoint
+alphabets. The content of each sequence (keys, values, query order) is drawn before any
+tokenization-specific randomness, so with the same seed the content is identical across $k$.
+
+\paragraph{Distractor control.}
+In the \emph{control} condition, each word is a single token ($A=W$) followed by $k-1$ distractor
+tokens drawn uniformly from a separate alphabet of 64 tokens, resampled at every position. This
+matches the number of recurrence steps of the real condition without requiring composition. A
+constant filler token would not do, since a selective model can learn to ignore it. Under H1 the
+control should degrade like the real condition; under H2 it should not.
+
+\paragraph{Length regimes.}
+In the main (\emph{content}) regime, every $k$ is trained with the same number of pairs, so sequences
+grow with $k$. In the \emph{tokens} regime, the number of training pairs is divided by $k$ so that
+token length matches $k=1$. Evaluation always uses the same number of pairs.
+
+\paragraph{Models.}
+All models have $d_{\text{model}}=128$ (Table~\ref{tab:configs}). Attention is a Llama-style
+Transformer with rotary embeddings and QK-norm~\citep{henry2020qknorm}; Gated DeltaNet and the
+hybrid come from the \texttt{fla} library~\citep{fla}; Mamba-2 comes from \texttt{mamba\_ssm}
+(Section~\ref{sec:pitfalls}). The pure models have 3 layers; the hybrid has 4 (three Gated DeltaNet
+layers and one attention layer) and serves as a positive control, since a single attention layer
+can solve MQAR at this scale. Mamba-2 follows the standard design without MLP blocks and has fewer
+non-embedding parameters than the others.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Model configurations. State is the number of floats in the recurrent state of one layer.
+Non-embedding parameters at $k=1$.}
+\label{tab:configs}
+\resizebox{\linewidth}{!}{\input{tabelas/configs}}
+\end{table}
+
+\paragraph{Training and evaluation.}
+Each run trains for 20{,}000 steps with batch 128, sampling the number of pairs per step from
+$\{4,8,16,32,64\}$ (a fixed 64 pairs did not train in pilots), AdamW ($\beta=(0.9,0.98)$, weight decay
+0.1), 5\% warmup and cosine decay to 10\%, bf16 autocast and gradient clipping at 1. Learning rates
+were chosen in a pilot sweep (Table~\ref{tab:configs}). Evaluation uses 1{,}024 fresh sequences with
+32, 64 and 128 pairs from a fixed evaluation seed; we report 64 pairs, the largest training length.
+A query is correct only if all its value tokens are the arg-max under teacher forcing.
+
+\paragraph{Grid.}
+Four architectures (three state sizes for each recurrent one), $k\in\{1,2,3,4,6\}$, real and control
+conditions, two length regimes and three seeds give \NExecucoes{} runs, about \HorasGPU{} GPU-hours on
+one RTX 5070 Ti, including restarts.
+
+\paragraph{Restart rule.}
+After seeds 0 and 1 had finished and before the three-seed analysis, we fixed a restart rule: a run
+that diverges or ends with training loss above $\ln(W)/2$ (near chance) is retrained with a new
+initialization, keeping training data and evaluation identical, up to two times. The analysis uses
+the first attempt that learned, or the last attempt if none did, so no run is dropped. The rule applies
+to every cell. \NReiniciadas{} runs needed a restart; after the rule, \NNaoAprenderam{} runs still had
+not learned, \NNaoAprenderamPrincipal{} in the real condition and \NNaoAprenderamControle{} in the
+control condition (out of \NControle{}).
+
+\section{Results}
+
+\subsection{Pretrained models: no consistent signal}
+
+Table~\ref{tab:nivel0} and Figure~\ref{fig:nivel0} compare slopes for the five Mamba/Pythia pairs.
+With 8 pairs, the smallest Mamba degrades faster than Pythia-160M, but the 1.4B and 2.8B Mambas
+degrade \emph{slower} than their Pythia pairs, and the middle sizes show no difference. With 32 and 64
+pairs, Mamba is already near the floor at $k=1$, so its slopes are uninformative. We see no
+consistent sign that Mamba pays more for fertility than attention at fixed data and tokenizer. This
+check is observational: the models may have seen some value forms more than others in training.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{nivel0.pdf}
+\caption{Pretrained models. Exact-match accuracy of Mamba and Pythia models on a phone book whose
+values carry the same content in 1, 2 or 3 GPT-NeoX tokens (200 prompts per point).}
+\label{fig:nivel0}
+\end{figure}
+
+\subsection{Synthetic experiment: the pre-registered criterion is not met}
+\label{sec:prereg}
+
+Table~\ref{tab:acc} gives accuracy per $k$ and Figure~\ref{fig:main} shows it per seed.
+Table~\ref{tab:prereg} applies the pre-registered descriptive test. No recurrent architecture has a
+slope that is both significantly and relevantly steeper than attention's: the Mamba-2 differences pass
+the 0.05 relevance threshold but their seed-bootstrap intervals include zero, and the Gated DeltaNet
+differences are small. The only interval that excludes zero belongs to the hybrid with 4{,}096 floats
+per layer, whose slope is \emph{shallower} than attention's because its $k=1$ accuracy is low
+(0.67; see Section~\ref{sec:explor}). Under the pre-registered rule, pre-training language models with tokenizers of different fertility
+is not justified, and this is our confirmatory result.
+
+The pre-registered primary model, the mixed logistic regression with attention as the reference
+level, could not be estimated meaningfully. Attention reached 100\% exact match in every cell with
+$k\le 4$ (quasi-complete separation), and both the variational Bayes fit and a cluster-robust GLM
+returned degenerate interaction estimates (for example, log-odds of about $-11$ with posterior standard
+deviations below $10^{-3}$ in the mixed model, and positive interactions for every group in the GLM).
+We therefore do not report them as evidence in either direction.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Exact-match accuracy with 64 pairs, real condition, content regime: mean over three seeds
+[min, max].}
+\label{tab:acc}
+\resizebox{\linewidth}{!}{\input{tabelas/acuracia}}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{acuracia_k.pdf}
+\caption{Accuracy against tokens per word $k$ (real condition, content regime, 64 pairs). Lines are
+means over three seeds and small dots are seeds; the dashed line is attention, repeated in each
+panel. The attention drop at $k=6$ comes from one seed whose loss was still decreasing at the end of
+training.}
+\label{fig:main}
+\end{figure}
+
+\begin{table}[tbp]
+\centering\small
+\caption{Pre-registered descriptive test: linear slope of accuracy in $k$ (content regime, 64 pairs),
+difference from attention with a 95\% bootstrap interval over seeds, and Holm-adjusted $p$. Attention
+slope: \incAtt.}
+\label{tab:prereg}
+\resizebox{\linewidth}{!}{\input{tabelas/preregistrada}}
+\end{table}
+
+\subsection{Exploratory: a threshold, not a slope}
+\label{sec:explor}
+
+The linear criterion misses a pattern visible in Figure~\ref{fig:main}. Accuracy of the pure
+recurrent models is flat or rises from $k=1$ to $k=3$ and then falls sharply. Mamba-2 with the
+largest state goes from \accMambaGrandekUm{} at $k=1$ to \accMambaGrandekTres{} at $k=3$, then to
+\accMambaGrandekQuatro{} at $k=4$ and \accMambaGrandekSeis{} at $k=6$; the Gated DeltaNet with
+3{,}072 floats per layer goes from \accGDNakTres{} to \accGDNakSeis{}. The hybrid stays near ceiling,
+and attention is at 1.00 at every $k$ in two of three seeds, with the third seed at \accAttSeisMin{}
+at $k=6$ because training had not converged.
+
+Two features flatten the linear slope. First, $k=1$ is depressed by a property of the design: with
+$A^k=W$, the $k=1$ alphabet has 4{,}096 tokens, each seen rarely during training, while at $k=2$ there
+are only 64. Mamba-2 and even one hybrid configuration are \emph{less} accurate at $k=1$ than at $k=2$.
+Second, the attention slope is driven by a single non-converged run. Table~\ref{tab:explor} gives an
+exploratory contrast that avoids the first problem, the drop from $k=2$ to $k=6$. It is large for every
+Mamba-2 configuration (0.53--0.63) and for two of three Gated DeltaNet configurations, and absent in the
+hybrid. This contrast was chosen after seeing the data and has three seeds; it should be read as a
+hypothesis for a confirmatory study, not as a confirmed effect.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Exploratory contrast (not pre-registered): accuracy drop from $k=2$ to $k=6$, mean and per
+seed, and the mean minus the attention drop.}
+\label{tab:explor}
+\input{tabelas/exploratoria}
+\end{table}
+
+\subsection{Mechanism: composition rather than distance in Mamba-2}
+\label{sec:mech}
+
+The distractor control separates H1 from H2 only where it can be learned. Mamba-2 learned it in every
+run, and its accuracy degrades much less with $k$ in the control than in the real condition
+(Figure~\ref{fig:mech}, Table~\ref{tab:mech}). The real-minus-control slope difference is negative for
+all three state sizes, and its interval excludes zero for two of them. Matching the number of
+recurrence steps with meaningless tokens costs Mamba-2 little; having to compose a word from several
+tokens costs it much more. This supports H2 over H1 for Mamba-2.
+
+For attention and Gated DeltaNet the control is not informative. Even after two restarts, 5 of 12
+attention control runs and 1 to 4 of 12 per Gated DeltaNet configuration never left chance (last
+column of Table~\ref{tab:mech}); all of the Gated DeltaNet failures are at $k=4$ or $k=6$, which is
+why its control slope is steeper than its real slope. Before restarts, attention failed the control at
+every $k\ge2$ in seeds 0 and 1. Accuracy in this condition reflects optimization failure rather than
+recall, so we cannot test H1 against H2 for these architectures.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{mecanismo_mamba2.pdf}
+\caption{Mamba-2: real $k$-token words against a length-matched control in which each word is one
+token followed by $k-1$ random distractors (content regime, 64 pairs).}
+\label{fig:mech}
+\end{figure}
+
+\begin{table}[tbp]
+\centering\small
+\caption{Real against control: linear slopes in $k$, their difference with a 95\% bootstrap interval
+over seeds, and the number of control runs that did not learn after the restart rule.}
+\label{tab:mech}
+\resizebox{\linewidth}{!}{\input{tabelas/mecanismo}}
+\end{table}
+
+\subsection{The tokens regime measures length extrapolation}
+
+When training sequences are shortened to match the token length of $k=1$
+(Table~\ref{tab:tokens} in Appendix~\ref{app:tokens}), every architecture collapses at evaluation,
+including attention (\accAttTokensSeis{} at $k=6$). In this regime the evaluation sequences are up to
+$k$ times longer than any training sequence, so it measures length generalization rather than the
+effect of fertility. We do not draw conclusions from it.
+
+\section{Discussion}
+
+\paragraph{What the results say about real tokenizers.}
+The cost we observe appears only at $k\ge4$. On a 50\,MB sample of the GigaVerbo
+corpus~\citep{correa2024tucano,correa2026tucano2}, SentencePiece BPE tokenizers~\citep{kudo2018sentencepiece}
+trained on Portuguese with 4K, 16K and 64K vocabularies have fertilities of 1.94, 1.54 and 1.36 tokens
+per word, and the GPT-NeoX tokenizer has 2.02. In the synthetic experiment, the range $k=1$ to $k=2$ shows no cost for any
+recurrent model. The same sample has 6.5 bytes per word (including the space), which is where the
+synthetic drop is largest. The mapping is loose, since real subwords are not uniform codes and real
+words carry more than 12 bits, but it suggests that fertility is not an extra recall cost for
+fixed-state models within the subword regime, and may become one for character- or byte-level models
+such as MambaByte~\citep{wang2024mambabyte}. The planned pre-training step, with BPE vocabularies
+from 4K to 64K, would likely not have reached the region where the effect appears.
+
+\paragraph{Why composition?}
+Under H2, a fixed-state model must decide what to write before it has seen the whole key. With
+$k=6$ and $A=4$, each token carries 2 bits, and the model has to carry partial keys across six steps
+while also storing the previous value. This fits the view that retrieval in Mamba-2 fails when the
+signal about what to store arrives late~\citep{yarden2026beyond}. A single attention layer avoids the
+problem by matching the whole key at read time, which is consistent with the hybrid staying at
+ceiling.
+
+\subsection{Deviations from the pre-registration}
+\label{sec:deviations}
+\begin{itemize}
+\item \textbf{Seeds.} The plan called for three pilot seeds and five in the final grid; we stopped after
+the pilot, so all results use three seeds.
+\item \textbf{Calibration.} The target of 85--95\% at $k=1$ was met only by Mamba-2 with 8{,}192 floats
+per layer and Gated DeltaNet with 3{,}072 and 4{,}096. Attention is at 100\% once it learns, which made the
+logistic model inestimable (Section~\ref{sec:prereg}).
+\item \textbf{Architecture choices from the pilot.} Three layers for the pure models, QK-norm for
+attention and four layers for the hybrid were chosen in pilots in which attention did not train with
+four layers and Gated DeltaNet did not train with two. The pair-count mixture and 20{,}000 steps were
+also chosen in pilots.
+\item \textbf{Restart rule.} Added after seeing two of three seeds (Section~\ref{sec:task}).
+\item \textbf{Per-distance accuracy.} We recorded accuracy by distance between write and query, but in
+this layout distance is confounded with query order, and we do not report it.
+\item \textbf{Pretrained models.} The HazyResearch attention/Mamba/Based trio was not evaluated, and
+only English prompts were used.
+\item \textbf{Pre-training with real tokenizers} was not run, as prescribed by the decision rule.
+\end{itemize}
+
+\subsection{Pitfalls we hit}
+\label{sec:pitfalls}
+\begin{itemize}
+\item In our environment (\texttt{fla} 0.6.0, bf16, RTX 5070 Ti), the \texttt{fla} Mamba-2 model
+propagated no information beyond its convolution window: changing the token at position 10 left the
+output at position 50 exactly unchanged, and training stalled at chance. We switched to
+\texttt{mamba\_ssm} and added a reach test to the setup checks.
+\item Pythia must be run in fp32 for this task (fp16 gave NaN; bf16 destroyed accuracy).
+\item With a minimal exact alphabet, $k=1$ is the hardest case for token-level learning (4{,}096 rare
+tokens), which confounds the low-$k$ end of the curve. A design that keeps the alphabet size
+constant, or that trains longer at $k=1$, would separate these effects.
+\item A random-distractor control that attention cannot learn at this scale does not test H1 for
+attention. Inserting distractors between pairs rather than inside words, or a curriculum, may fix this.
+\item Kernels for these models are not deterministic: the same seed gave 41\% and 69\% in two runs of the
+same Mamba-2 configuration in a pilot. Seeds measure initialization and data order, not the full run-to-run
+variance.
+\end{itemize}
+
+\subsection{Limitations}
+The models are small (0.3--1M non-embedding parameters) and trained on a synthetic task; the effect
+may differ at scale or with natural text. Random codes lack the structure of real subwords (shared
+prefixes and suffixes). Mamba-2 has fewer non-embedding parameters than the other models, so
+comparisons across architectures are not parameter-matched. With three seeds, bootstrap intervals over
+seeds are coarse.
+
+\section{Conclusion}
+With content fixed, we find no evidence under our pre-registered linear criterion that fertility
+costs fixed-state models more recall than attention. The data show instead a threshold: Mamba-2 and
+two of three Gated DeltaNet configurations are unaffected up to three tokens per word and drop sharply at four and six, while
+attention and a 3:1 hybrid are not affected, and for Mamba-2 the drop comes from composing multi-token
+keys rather than from the number of steps. Since subword tokenizers for Portuguese sit well below that
+threshold, we do not expect fertility to be a specific problem for recurrent models there; a
+confirmatory test of the threshold, with more seeds and a pre-registered $k=2$ versus $k=6$
+contrast, is the natural next step, and byte-level models are where it would matter.
+
+\section*{Code and data availability}
+{\sloppy
+All code, configurations, raw results (one JSON line per run and evaluation) and the pre-registration
+% TODO: trocar pelo link do GitHub antes de submeter
+notes are in the authors' repository. \texttt{scripts/nivel1.py} runs and analyzes the synthetic experiment,
+\texttt{scripts/nivel0.py} runs the pretrained-model check, and \texttt{scripts/artigo.py} regenerates every figure,
+table and number in this paper from the raw results.\par}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\section{Tokens regime}
+\label{app:tokens}
+\begin{table}[H]
+\centering\small
+\caption{Accuracy in the tokens regime (training token length matched to $k=1$), real condition,
+64 pairs, mean over three seeds.}
+\label{tab:tokens}
+\input{tabelas/tokens}
+\end{table}
+
+\section{Pretrained-model slopes}
+\begin{table}[H]
+\centering\small
+\caption{Pretrained models: slope of accuracy in tokens per value for Mamba and Pythia, difference
+(Mamba minus Pythia) and 95\% paired bootstrap interval over 200 prompts.}
+\label{tab:nivel0}
+\input{tabelas/nivel0}
+\end{table}
+
+\end{document}

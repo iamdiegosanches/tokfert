@@ -1,0 +1,16 @@
+{
+  "regime": "conteudo",
+  "arquiteturas_com_efeito": [],
+  "seguir_para_nivel_2": false,
+  "interacao_exclui_zero": [
+    "gdn_e0",
+    "gdn_e1",
+    "gdn_e2",
+    "hibrido_e0",
+    "hibrido_e1",
+    "hibrido_e2",
+    "mamba2_e0",
+    "mamba2_e1",
+    "mamba2_e2"
+  ]
+}

@@ -1,0 +1,55 @@
+# Complemento da varredura de profundidade: 3 camadas (25/11/2026).
+base:
+  W: 4096
+  d_model: 128
+  n_camadas: 4
+  batch: 128
+  passos: 8000
+  n_pares_treino:
+  - 4
+  - 8
+  - 16
+  - 32
+  - 64
+  n_pares_eval:
+  - 16
+  - 64
+  lotes_eval: 8
+  batch_eval: 64
+  n_distratores: 64
+  log_cada: 1000
+  backend: fla
+arquiteturas:
+- arq: atencao
+  lr:
+  - 0.0003
+  - 0.001
+  n_camadas:
+  - 3
+- arq: mamba2
+  lr:
+  - 0.001
+  - 0.003
+  n_camadas:
+  - 3
+  estados:
+  - state_size: 32
+    expand: 2
+    head_dim: 32
+- arq: gdn
+  lr:
+  - 0.0003
+  - 0.001
+  n_camadas:
+  - 3
+  estados:
+  - num_heads: 2
+    head_dim: 48
+    expand_v: 1
+k:
+- 1
+regimes:
+- conteudo
+controle: false
+sementes:
+- 0

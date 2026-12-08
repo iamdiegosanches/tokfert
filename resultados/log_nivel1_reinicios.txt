@@ -1,0 +1,187 @@
+=== reinícios começaram: sex 27 nov 2026 16:52:04 -03 ===
+30 execuções precisam de reinício (limite de 2 por execução)
+[reinício 1/30] atencao/e0 k=2 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.097 perda_final=4.298 (226s)
+    n=64: acc_exata=0.050 perda_final=4.298 (226s)
+    n=128: acc_exata=0.002 perda_final=4.298 (226s)
+[reinício 1/30] atencao/e0 k=2 ctrl=True conteudo s=0 lr=0.001 tentativa=2
+    n=32: acc_exata=0.097 perda_final=4.268 (221s)
+    n=64: acc_exata=0.053 perda_final=4.268 (221s)
+    n=128: acc_exata=0.002 perda_final=4.268 (221s)
+[reinício 2/30] atencao/e0 k=2 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.999 perda_final=0.001 (221s)
+    n=64: acc_exata=0.999 perda_final=0.001 (221s)
+    n=128: acc_exata=0.329 perda_final=0.001 (221s)
+[reinício 3/30] atencao/e0 k=3 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.099 perda_final=4.298 (272s)
+    n=64: acc_exata=0.051 perda_final=4.298 (272s)
+    n=128: acc_exata=0.002 perda_final=4.298 (273s)
+[reinício 3/30] atencao/e0 k=3 ctrl=True conteudo s=0 lr=0.001 tentativa=2
+    n=32: acc_exata=0.102 perda_final=4.249 (271s)
+    n=64: acc_exata=0.053 perda_final=4.249 (271s)
+    n=128: acc_exata=0.002 perda_final=4.249 (272s)
+[reinício 4/30] atencao/e0 k=3 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.097 perda_final=4.457 (272s)
+    n=64: acc_exata=0.051 perda_final=4.457 (272s)
+    n=128: acc_exata=0.002 perda_final=4.457 (272s)
+[reinício 4/30] atencao/e0 k=3 ctrl=True conteudo s=1 lr=0.001 tentativa=2
+    n=32: acc_exata=0.099 perda_final=4.382 (272s)
+    n=64: acc_exata=0.052 perda_final=4.382 (272s)
+    n=128: acc_exata=0.002 perda_final=4.382 (272s)
+[reinício 5/30] atencao/e0 k=3 ctrl=True conteudo s=2 lr=0.001 tentativa=1
+    n=32: acc_exata=0.099 perda_final=4.282 (270s)
+    n=64: acc_exata=0.052 perda_final=4.282 (270s)
+    n=128: acc_exata=0.002 perda_final=4.282 (270s)
+[reinício 5/30] atencao/e0 k=3 ctrl=True conteudo s=2 lr=0.001 tentativa=2
+    n=32: acc_exata=0.583 perda_final=1.625 (270s)
+    n=64: acc_exata=0.241 perda_final=1.625 (270s)
+    n=128: acc_exata=0.008 perda_final=1.625 (270s)
+[reinício 6/30] atencao/e0 k=4 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.100 perda_final=4.240 (329s)
+    n=64: acc_exata=0.052 perda_final=4.240 (329s)
+    n=128: acc_exata=0.002 perda_final=4.240 (329s)
+[reinício 6/30] atencao/e0 k=4 ctrl=True conteudo s=0 lr=0.001 tentativa=2
+    n=32: acc_exata=0.100 perda_final=4.152 (329s)
+    n=64: acc_exata=0.051 perda_final=4.152 (329s)
+    n=128: acc_exata=0.000 perda_final=4.152 (329s)
+[reinício 7/30] atencao/e0 k=4 ctrl=True conteudo s=2 lr=0.001 tentativa=1
+    n=32: acc_exata=0.095 perda_final=4.419 (327s)
+    n=64: acc_exata=0.050 perda_final=4.419 (327s)
+    n=128: acc_exata=0.003 perda_final=4.419 (327s)
+[reinício 7/30] atencao/e0 k=4 ctrl=True conteudo s=2 lr=0.001 tentativa=2
+    n=32: acc_exata=0.095 perda_final=4.476 (329s)
+    n=64: acc_exata=0.048 perda_final=4.476 (329s)
+    n=128: acc_exata=0.002 perda_final=4.476 (329s)
+[reinício 8/30] atencao/e0 k=6 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.093 perda_final=4.581 (459s)
+    n=64: acc_exata=0.048 perda_final=4.581 (459s)
+    n=128: acc_exata=0.002 perda_final=4.581 (459s)
+[reinício 8/30] atencao/e0 k=6 ctrl=True conteudo s=1 lr=0.001 tentativa=2
+    n=32: acc_exata=0.098 perda_final=4.428 (459s)
+    n=64: acc_exata=0.052 perda_final=4.428 (459s)
+    n=128: acc_exata=0.002 perda_final=4.428 (460s)
+[reinício 9/30] atencao/e0 k=6 ctrl=True conteudo s=2 lr=0.001 tentativa=1
+    n=32: acc_exata=0.475 perda_final=1.922 (465s)
+    n=64: acc_exata=0.094 perda_final=1.922 (466s)
+    n=128: acc_exata=0.001 perda_final=1.922 (466s)
+[reinício 10/30] mamba2/e0 k=6 ctrl=True conteudo s=1 lr=0.003 tentativa=1
+    n=32: acc_exata=0.796 perda_final=1.043 (486s)
+    n=64: acc_exata=0.420 perda_final=1.043 (486s)
+    n=128: acc_exata=0.069 perda_final=1.043 (486s)
+[reinício 11/30] gdn/e0 k=2 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=1.000 perda_final=0.013 (301s)
+    n=64: acc_exata=0.991 perda_final=0.013 (301s)
+    n=128: acc_exata=0.034 perda_final=0.013 (302s)
+GPU em uso por outro processo: pid 2629752 (telessaude_env/bin/python, 956 MiB). Espere terminar ou use --forcar.
+=== reinícios terminaram: sex 27 nov 2026 18:28:31 -03 ===
+=== reinícios começaram: sex 27 nov 2026 19:48:11 -03 ===
+19 execuções precisam de reinício (limite de 2 por execução)
+[reinício 1/19] gdn/e0 k=3 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.924 perda_final=0.505 (369s)
+    n=64: acc_exata=0.690 perda_final=0.505 (370s)
+    n=128: acc_exata=0.186 perda_final=0.505 (370s)
+[reinício 2/19] gdn/e0 k=4 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.100 perda_final=4.270 (433s)
+    n=64: acc_exata=0.040 perda_final=4.270 (433s)
+    n=128: acc_exata=0.001 perda_final=4.270 (433s)
+[reinício 2/19] gdn/e0 k=4 ctrl=True conteudo s=1 lr=0.001 tentativa=2
+    n=32: acc_exata=0.000 perda_final=8.318 (430s)
+    n=64: acc_exata=0.000 perda_final=8.318 (430s)
+    n=128: acc_exata=0.000 perda_final=8.318 (430s)
+[reinício 3/19] gdn/e0 k=6 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.992 perda_final=0.130 (585s)
+    n=64: acc_exata=0.902 perda_final=0.130 (585s)
+    n=128: acc_exata=0.271 perda_final=0.130 (585s)
+[reinício 4/19] gdn/e0 k=6 ctrl=True conteudo s=2 lr=0.001 tentativa=1
+    n=32: acc_exata=0.000 perda_final=8.318 (585s)
+    n=64: acc_exata=0.000 perda_final=8.318 (585s)
+    n=128: acc_exata=0.000 perda_final=8.318 (586s)
+[reinício 4/19] gdn/e0 k=6 ctrl=True conteudo s=2 lr=0.001 tentativa=2
+    n=32: acc_exata=0.000 perda_final=8.318 (585s)
+    n=64: acc_exata=0.000 perda_final=8.318 (585s)
+    n=128: acc_exata=0.000 perda_final=8.318 (585s)
+[reinício 5/19] gdn/e1 k=1 ctrl=False conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.971 perda_final=0.314 (260s)
+    n=64: acc_exata=0.696 perda_final=0.314 (260s)
+    n=128: acc_exata=0.263 perda_final=0.314 (260s)
+[reinício 6/19] gdn/e1 k=2 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=1.000 perda_final=0.013 (301s)
+    n=64: acc_exata=0.989 perda_final=0.013 (301s)
+    n=128: acc_exata=0.251 perda_final=0.013 (301s)
+[reinício 7/19] gdn/e1 k=3 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.623 perda_final=1.267 (366s)
+    n=64: acc_exata=0.368 perda_final=1.267 (366s)
+    n=128: acc_exata=0.049 perda_final=1.267 (366s)
+[reinício 8/19] gdn/e1 k=3 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.987 perda_final=0.284 (363s)
+    n=64: acc_exata=0.787 perda_final=0.284 (363s)
+    n=128: acc_exata=0.152 perda_final=0.284 (363s)
+[reinício 9/19] gdn/e1 k=4 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.076 perda_final=4.981 (430s)
+    n=64: acc_exata=0.033 perda_final=4.981 (430s)
+    n=128: acc_exata=0.001 perda_final=4.981 (431s)
+[reinício 9/19] gdn/e1 k=4 ctrl=True conteudo s=0 lr=0.001 tentativa=2
+    n=32: acc_exata=0.076 perda_final=5.367 (432s)
+    n=64: acc_exata=0.034 perda_final=5.367 (432s)
+    n=128: acc_exata=0.002 perda_final=5.367 (432s)
+[reinício 10/19] gdn/e1 k=4 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.097 perda_final=4.342 (431s)
+    n=64: acc_exata=0.043 perda_final=4.342 (432s)
+    n=128: acc_exata=0.002 perda_final=4.342 (432s)
+[reinício 10/19] gdn/e1 k=4 ctrl=True conteudo s=1 lr=0.001 tentativa=2
+    n=32: acc_exata=0.000 perda_final=8.318 (431s)
+    n=64: acc_exata=0.000 perda_final=8.318 (431s)
+    n=128: acc_exata=0.000 perda_final=8.318 (431s)
+[reinício 11/19] gdn/e1 k=6 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.073 perda_final=4.983 (582s)
+    n=64: acc_exata=0.033 perda_final=4.983 (582s)
+    n=128: acc_exata=0.001 perda_final=4.983 (583s)
+[reinício 11/19] gdn/e1 k=6 ctrl=True conteudo s=0 lr=0.001 tentativa=2
+    n=32: acc_exata=0.031 perda_final=6.347 (584s)
+    n=64: acc_exata=0.005 perda_final=6.347 (585s)
+    n=128: acc_exata=0.001 perda_final=6.347 (585s)
+[reinício 12/19] gdn/e1 k=6 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.000 perda_final=8.318 (584s)
+    n=64: acc_exata=0.000 perda_final=8.318 (584s)
+    n=128: acc_exata=0.000 perda_final=8.318 (584s)
+[reinício 12/19] gdn/e1 k=6 ctrl=True conteudo s=1 lr=0.001 tentativa=2
+    n=32: acc_exata=0.000 perda_final=8.318 (583s)
+    n=64: acc_exata=0.000 perda_final=8.318 (583s)
+    n=128: acc_exata=0.000 perda_final=8.318 (584s)
+[reinício 13/19] gdn/e2 k=2 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.999 perda_final=0.030 (301s)
+    n=64: acc_exata=0.972 perda_final=0.030 (301s)
+    n=128: acc_exata=0.342 perda_final=0.030 (301s)
+[reinício 14/19] gdn/e2 k=3 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.239 perda_final=3.021 (364s)
+    n=64: acc_exata=0.083 perda_final=3.021 (364s)
+    n=128: acc_exata=0.018 perda_final=3.021 (364s)
+[reinício 15/19] gdn/e2 k=4 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.112 perda_final=3.492 (433s)
+    n=64: acc_exata=0.060 perda_final=3.492 (433s)
+    n=128: acc_exata=0.001 perda_final=3.492 (433s)
+[reinício 16/19] gdn/e2 k=4 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.000 perda_final=8.318 (432s)
+    n=64: acc_exata=0.000 perda_final=8.318 (432s)
+    n=128: acc_exata=0.000 perda_final=8.318 (432s)
+[reinício 16/19] gdn/e2 k=4 ctrl=True conteudo s=1 lr=0.001 tentativa=2
+    n=32: acc_exata=0.862 perda_final=0.601 (431s)
+    n=64: acc_exata=0.638 perda_final=0.601 (431s)
+    n=128: acc_exata=0.191 perda_final=0.601 (432s)
+[reinício 17/19] gdn/e2 k=6 ctrl=True conteudo s=0 lr=0.001 tentativa=1
+    n=32: acc_exata=0.114 perda_final=3.531 (584s)
+    n=64: acc_exata=0.060 perda_final=3.531 (584s)
+    n=128: acc_exata=0.005 perda_final=3.531 (584s)
+[reinício 18/19] gdn/e2 k=6 ctrl=True conteudo s=1 lr=0.001 tentativa=1
+    n=32: acc_exata=0.000 perda_final=8.318 (583s)
+    n=64: acc_exata=0.000 perda_final=8.318 (583s)
+    n=128: acc_exata=0.000 perda_final=8.318 (584s)
+[reinício 18/19] gdn/e2 k=6 ctrl=True conteudo s=1 lr=0.001 tentativa=2
+    n=32: acc_exata=0.092 perda_final=4.574 (583s)
+    n=64: acc_exata=0.043 perda_final=4.574 (583s)
+    n=128: acc_exata=0.003 perda_final=4.574 (583s)
+[reinício 19/19] hibrido/e0 k=6 ctrl=True conteudo s=2 lr=0.001 tentativa=1
+    n=32: acc_exata=0.118 perda_final=3.415 (709s)
+    n=64: acc_exata=0.060 perda_final=3.415 (709s)
+    n=128: acc_exata=0.003 perda_final=3.415 (709s)
+=== reinícios terminaram: sex 27 nov 2026 23:20:56 -03 ===
