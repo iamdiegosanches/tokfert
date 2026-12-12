@@ -1,15 +1,57 @@
 # tokfert-pt
 
-Código do pré-projeto **"Tokenização e memória de estado fixo em modelos recorrentes para o português"**
+**Tokenização e memória de estado fixo em modelos recorrentes para o português**
 
-A pergunta é se a fertilidade da tokenização (tokens por unidade de conteúdo) prejudica mais a
-recuperação em contexto de modelos de estado fixo (Mamba-2, Gated DeltaNet) do que a de
-transformers, com o conteúdo mantido fixo. O método tem três níveis de custo crescente.
+![status](https://img.shields.io/badge/status-resultado_pr%C3%A9--registrado-blue?style=flat-square)
+![resultado](https://img.shields.io/badge/crit%C3%A9rio_pr%C3%A9--registrado-n%C3%A3o_atendido-lightgrey?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-> **Status (24/11/2026):** ambiente instalado em `.venv`, testes passando na CPU (21 aprovados,
-> 1 pulado), modelos do Nível 0 baixados e pipeline do Nível 0 validado na CPU. Os tokenizadores do
-> Nível 2 foram treinados numa amostra de 2,2 GB. **Nada rodou na GPU ainda.** O primeiro passo é
-> `python scripts/verificar.py --gpu` e, depois, os smoke tests abaixo.
+> **TL;DR (EN):** A controlled, pre-registered study of whether tokenizer *fertility* (tokens per unit of content) costs fixed-state models (Mamba-2, Gated DeltaNet) more in-context recall than attention, with content held fixed. **The pre-registered linear criterion is not met by any architecture (null result).** An exploratory, non-pre-registered pattern shows a sharp accuracy drop for Mamba-2 and Gated DeltaNet between 3 and 6 tokens per word, absent in attention and in a 3:1 hybrid. Small models, synthetic task, 3 seeds. Paper draft: [`artigo/main.pdf`](artigo/main.pdf).
+
+## Pergunta
+
+Com o conteúdo mantido fixo, a acurácia de recuperação em contexto cai mais depressa com o número de tokens por palavra (*k*) em modelos de estado fixo do que em atenção? Se cai, por quê?
+
+Três hipóteses concorrentes, definidas antes do experimento:
+
+- **H0 (só capacidade):** o limite é o tamanho do estado em bits, que não muda com *k*. Não há interação arquitetura × *k*.
+- **H1 (distância):** cada token extra adiciona decaimento e interferência, tenha ele conteúdo ou não.
+- **H2 (composição):** o modelo precisa montar a chave com *k* tokens antes de decidir o que guardar.
+
+## Resultado resumido
+
+O experimento sintético treinou atenção, Mamba-2, Gated DeltaNet e um híbrido 3:1 do zero: **510 execuções, 3 sementes, cerca de 49 horas de GPU** numa RTX 5070 Ti. Há também uma checagem com 10 modelos pré-treinados (5 pares Mamba/Pythia).
+
+| O que | Resultado |
+| --- | --- |
+| **Critério pré-registrado** (inclinação linear da acurácia em *k* mais íngreme que a da atenção) | **Não atendido por nenhuma arquitetura.** Por isso, o pré-treino do Nível 2 não foi executado, como a regra de decisão mandava. |
+| **Modelo logístico misto pré-registrado** | Não pôde ser estimado de forma útil: a atenção chegou a 100% em todas as células com *k* ≤ 4 (separação quase completa). Não é evidência em nenhuma direção. |
+| **Padrão exploratório** (não pré-registrado, escolhido depois de ver os dados) | Mamba-2 e Gated DeltaNet ficam estáveis até *k* = 3 e caem forte em *k* = 4 e 6. Atenção e híbrido ficam perto do teto. |
+| **Mecanismo (só Mamba-2)** | Um controle com tokens distratores aleatórios, que iguala o comprimento sem exigir composição, degrada bem menos. Isso sugere composição de chave e não distância (H2 sobre H1). Para atenção e Gated DeltaNet o controle não é informativo (várias execuções não aprenderam). |
+| **Modelos pré-treinados** | Sem sinal consistente de que o Mamba paga mais pela fertilidade do que o Pythia. |
+
+Acurácia exata com 64 pares, condição real, média de 3 sementes (valores gerados em `artigo/numeros.tex`):
+
+| Arquitetura | k=1 | k=2 | k=3 | k=4 | k=6 |
+| --- | --- | --- | --- | --- | --- |
+| Mamba-2 (maior estado) | 0,91 | 0,99 | 0,99 | 0,73 | 0,47 |
+| Gated DeltaNet (3.072 floats/camada) | 0,89 | 0,91 | 0,91 | 0,69 | 0,58 |
+
+**Como ler isso, sem exagerar:**
+
+- O padrão de limiar é **exploratório** e foi observado com apenas 3 sementes. Deve ser lido como hipótese para um estudo confirmatório, não como efeito confirmado.
+- Os modelos são pequenos (0,3 a 1M de parâmetros fora do embedding) e a tarefa é sintética. O efeito pode mudar em escala ou com texto natural.
+- Os tokenizadores de subpalavra para o português têm fertilidade de 1,4 a 2,0 tokens por palavra, bem abaixo da região onde a queda aparece. Isso sugere que a fertilidade não é um custo extra de recuperação nessa faixa, mas pode virar um em modelos de caractere ou byte. É uma extrapolação, não um resultado medido.
+
+Os desvios do pré-registro, as falhas de desenho e as limitações estão listados no artigo (seções "Deviations from the pre-registration", "Pitfalls we hit" e "Limitations").
+
+## Desenho
+
+- **Tarefa:** MQAR com palavras de *k* tokens, em que cada palavra carrega exatamente 12 bits para qualquer *k* (W = 4096 = 2¹²). Com *k* = 1, 2, 3, 4 e 6, os alfabetos têm A = 4096, 64, 16, 8 e 4 tokens.
+- **Controle com distratores:** cada palavra é um token seguido de *k* − 1 tokens aleatórios de um alfabeto separado, sorteados de novo em cada posição. Isso iguala o número de passos de recorrência sem exigir composição.
+- **Regimes de comprimento:** no regime principal (`conteudo`), todos os *k* treinam com o mesmo número de pares. No regime `tokens`, o número de pares é dividido por *k*. Este último mede extrapolação de comprimento e não entra nas conclusões.
+- **Pré-registro:** hipóteses, métrica, regra de decisão e relevância mínima (0,05 de inclinação) fixados antes do experimento em [`PREREGISTRO.md`](PREREGISTRO.md).
 
 ## Estrutura
 
@@ -21,19 +63,18 @@ tokfert/
   nivel1/tarefa.py      MQAR com palavras de k tokens, bits fixos e controle com distratores
   nivel1/treino.py      treino e avaliação de uma execução
   nivel1/grade.py       expansão da grade de fatores e execução com retomada
-  nivel2/tokenizadores  SentencePiece 4K/16K/64K na mesma amostra; fertilidade
-  nivel2/dados.py       amostra do GigaVerbo-v2, pré-tokenização, carregador com orçamento em bytes
-  nivel2/pretreino.py   pré-treino com checkpoints e BPB de validação
-  nivel2/avaliar.py     agulhas no palheiro em português, comprimento em bytes
+  nivel2/               pré-treino em português (preparado, NÃO executado)
   analise/              inclinações, bootstrap, Holm, regra de decisão, modelo logístico misto
 configs/                smoke, varredura de LR, grade do Nível 1, Nível 2
-scripts/                nivel0.py, nivel1.py, nivel2.py (linha de comando)
+scripts/                nivel0.py, nivel1.py, nivel2.py, artigo.py (linha de comando)
 tests/                  tarefa sintética, análise, orçamento em bytes
+resultados/             saídas brutas (JSONL) e analise_nivel1_prelim/ (CSVs e decisao.json)
+artigo/                 rascunho do artigo (main.tex, main.pdf, figuras, tabelas)
 ```
 
 ## Instalação
 
-Já feita em `.venv` (versões em `requirements-lock.txt`). Para refazer:
+Versões em `requirements-lock.txt`. Para refazer o ambiente:
 
 ```bash
 cd ~/tokfert-pt
@@ -57,10 +98,9 @@ causal sem padding, conferida contra uma implementação de referência: erro m�
 
 Nada no Hugging Face exige login ou aceite de termos: Mamba, Pythia e o GigaVerbo-v2 são públicos.
 
-## Ordem de execução
+## Como reproduzir
 
-Todos os comandos que usam a GPU abortam se houver **outro processo** nela (a checagem vale antes
-de cada execução da grade). Use `--forcar` para rodar mesmo assim.
+Todos os comandos que usam a GPU abortam se houver **outro processo** nela. Use `--forcar` para rodar mesmo assim.
 
 **Nível 0** (menos de 10 h de GPU):
 
@@ -69,10 +109,7 @@ python scripts/nivel0.py rodar --tamanhos 130m 370m 790m 1.4b 2.8b
 python scripts/nivel0.py analisar
 ```
 
-Smoke test esperado: a atenção (Pythia) acima do Mamba na lista telefônica (Jelassi et al., 2024).
-Os dois rodam em fp32: o Pythia quebra em meia precisão (em bf16, o Pythia-160M foi de 60% para 0%).
-No teste na CPU com 4 amostras, o Mamba-130M ficou acima do Pythia-160M em k = 1; com 4 amostras
-isso não quer dizer nada, mas vale olhar no smoke test com mais amostras.
+Os dois modelos rodam em fp32: o Pythia quebra em meia precisão (em bf16, o Pythia-160M foi de 60% para 0%).
 
 **Nível 1** (núcleo do projeto):
 
@@ -82,23 +119,19 @@ python scripts/nivel1.py rodar --grade configs/nivel1_lr.yaml    --resultados re
 python scripts/nivel1.py listar --grade configs/nivel1_grade.yaml
 python scripts/nivel1.py rodar  --grade configs/nivel1_grade.yaml --resultados resultados/nivel1.jsonl
 python scripts/nivel1.py analisar --resultados resultados/nivel1.jsonl --n-pares-eval 64
-# resultado final com 5 sementes:
-python scripts/nivel1.py rodar  --grade configs/nivel1_grade.yaml --resultados resultados/nivel1.jsonl --sementes 0 1 2 3 4
 ```
 
-Smoke test esperado: em k = 1, a atenção resolve o MQAR e o Mamba-2 com estado 4 fica abaixo do
-de estado 32. Antes da grade, ajustar em `nivel1_grade.yaml` as taxas de aprendizado (da varredura) e
-os tamanhos de estado, para que todas as arquiteturas comecem entre 85% e 95% em k = 1.
+A grade completa tem 850 execuções com 5 sementes. O artigo reporta o piloto com 3 sementes (510 execuções), que
+é o que está em `resultados/`. `listar` mostra a estimativa de horas.
 
-A grade completa tem 850 execuções com 5 sementes (10 combinações de arquitetura e estado,
-17 condições de k, controle e regime). `listar` mostra a estimativa de horas.
+**Artigo:** `python scripts/artigo.py` regenera todas as figuras, tabelas e números (`numeros.tex`) a partir de
+`resultados/`, e `latexmk -pdf main.tex` dentro de `artigo/` compila o PDF.
 
-**Nível 2** (só se a decisão do Nível 1 mandar seguir). A validação, os primeiros 2,2 GB do treino e os
-três tokenizadores já estão em `dados/` e `tokenizadores/`. Falta baixar o treino completo (42 GB),
-que repete a mesma ordem de documentos:
+**Nível 2** (só se a decisão do Nível 1 mandar seguir; **a decisão preliminar foi não seguir**, ver
+`resultados/analise_nivel1_prelim/decisao.json`):
 
 ```bash
-python scripts/nivel2.py baixar          # treino completo; a validação sai idêntica
+python scripts/nivel2.py baixar          # treino completo (42 GB)
 python scripts/nivel2.py pretokenizar
 python scripts/nivel2.py contar          # ajustar n_camadas para ~125M fora do embedding
 python scripts/nivel2.py treinar --arq gdn --tokenizador sp_bpe_16k --semente 0
@@ -110,32 +143,30 @@ python scripts/nivel2.py avaliar --execucao execucoes/nivel2/gdn_sp_bpe_16k_s0
 
 - **Alfabeto mínimo exato.** W = 4096 = 2¹² dá A = 4096, 64, 16, 8 e 4 para k = 1, 2, 3, 4 e 6.
   Todos os códigos são usados, então nenhum token sozinho identifica a palavra.
-- **Controle com distratores.** Em k = 1, cada palavra é seguida de k − 1 tokens aleatórios de
-  um alfabeto separado, sorteados de novo em cada posição (também nas consultas). Um token constante
-  seria fácil de ignorar para um modelo seletivo.
+- **Controle com distratores.** Os distratores são sorteados de novo em cada posição (também nas consultas).
+  Um token constante seria fácil de ignorar para um modelo seletivo.
 - **Conteúdo pareado.** Chaves, valores e ordem das consultas são sorteados antes dos distratores;
   com a mesma semente, o conteúdo é idêntico entre os k e entre as condições.
 - **Acerto exato** com teacher forcing, que equivale à decodificação gulosa. A acurácia por token
   fica como diagnóstico.
-- **Logits só nas posições de alvo**, para não guardar [lote × comprimento × vocabulário].
-- **Corpus intercalado.** No GigaVerbo-v2 as fontes se agrupam dentro de cada arquivo parquet. O download
-  pega um documento de cada um dos 56 arquivos por vez, em ordem fixa, para misturar as fontes.
-- **Orçamento em bytes por fronteira de documento.** Todos os tokenizadores veem exatamente os
-  mesmos documentos; só o número de tokens e de passos muda.
+- **Regra de reinício.** Uma execução que diverge ou termina com perda perto do acaso é retreinada com nova
+  inicialização, no máximo duas vezes, mantendo dados e avaliação. Nenhuma execução é descartada.
 - **Falhas são registradas** (status "falhou") e não são repetidas automaticamente.
 
-## Pendências conhecidas
+## Limitações conhecidas
 
-- Nada rodou na GPU. O `causal-conv1d` compilado e os kernels Triton só são testados de fato pelo
-  `verificar.py --gpu` e pelos smoke tests.
-- O trio de 1B da HazyResearch (atenção, Mamba e Based) não está integrado: usa o tokenizador do GPT-2
-  e depende do pacote `based` com `flash-attn` compilado.
-- O RULER-PT e o OneRULER em português ainda não estão integrados; a avaliação própria de agulhas cobre o caso
-  com comprimento em bytes, limitada ao contexto de treino (2048 tokens).
-- **Disco no Nível 2:** o treino completo pede cerca de 42 GB de JSONL mais 85 GB de tokens pré-tokenizados
-  (24, 19, 17 e 25 GB para 4K, 16K, 64K e NeoX), uns 127 GB no total. Em 24/11/2026 havia 128 GB livres.
-  Apagar o `treino.jsonl` depois de pré-tokenizar, ou deixar o NeoX de fora, resolve.
-- **Faixa de fertilidade do Nível 2 é estreita:** de 1,36 (64K) a 1,94 (4K) tokens por palavra, 1,4 vez, contra
-  k de 1 a 6 no Nível 1. Um vocabulário menor (1K, ou bytes) ampliaria a faixa.
-- O GigaVerbo-v2 não tem licença única (vale a de cada fonte); isso precisa constar no artigo.
-- O Mamba-3 constrói e tem caminho rápido, mas não está nas grades (é opcional no desenho).
+- Três sementes, modelos pequenos e tarefa sintética.
+- O Mamba-2 tem menos parâmetros fora do embedding que os outros, então as comparações entre arquiteturas não são pareadas em parâmetros.
+- Os kernels não são determinísticos: a mesma semente deu 41% e 69% em duas execuções da mesma configuração de Mamba-2 num piloto.
+- Com o alfabeto mínimo exato, *k* = 1 é o caso mais difícil para aprendizado em nível de token (4.096 tokens raros), o que confunde a ponta de *k* baixo da curva.
+- O controle com distratores não é aprendido pela atenção nessa escala, então H1 não pôde ser testada para ela.
+- O trio de 1B da HazyResearch (atenção, Mamba e Based) e os benchmarks RULER-PT e OneRULER em português não estão integrados.
+- A faixa de fertilidade do Nível 2 é estreita (1,36 a 1,94 tokens por palavra) comparada à do Nível 1.
+- O GigaVerbo-v2 não tem licença única; vale a de cada fonte.
+- O Mamba-3 constrói e tem caminho rápido, mas não está nas grades.
+
+## Autor
+
+Diego S. N. dos Santos, UFOP.
+
+<!-- Defina a licença do código. Depois de publicar o artigo, adicione um CITATION.cff e troque o TODO de disponibilidade de código em artigo/main.tex pelo link deste repositório. -->
