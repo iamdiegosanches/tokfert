@@ -1,7 +1,6 @@
 # tokfert-pt
 
 Código do pré-projeto **"Tokenização e memória de estado fixo em modelos recorrentes para o português"**
-([documento](https://claude.ai/artifact/M6RAQZecD26J2CY6KF7BWG)).
 
 A pergunta é se a fertilidade da tokenização (tokens por unidade de conteúdo) prejudica mais a
 recuperação em contexto de modelos de estado fixo (Mamba-2, Gated DeltaNet) do que a de
